@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SyntArt Studio | İzmir Google Ads, Instagram Reklam, Tasarım ve Baskı</title>
+<meta name="description" content="Bostanlı, Karşıyaka'da yerel işletmeler için Google Ads, Instagram reklamları, web sitesi, tasarım ve baskı. Ücretsiz reklam analizi için WhatsApp'tan yazın.">
+<meta property="og:title" content="SyntArt Studio | İşletmenizi Google'da ve sosyal medyada öne çıkarıyoruz">
+<meta property="og:description" content="Google Ads, Instagram reklamları, tasarım ve baskı tek çatı altında. İzmir, Karşıyaka, Bostanlı.">
+<meta property="og:image" content="assets/tanitim-kapak.jpg">
+<meta property="og:locale" content="tr_TR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#15161A; --paper:#F6F4EF; --sand:#ECE8DF; --card:#24252B;
+  --muted:#55565C; --muted-dark:#B5B3AD; --line:#E4E1D9;
+  --accent:#C2361F; --accent-soft:#F08A75;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.5}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0}
+a{color:var(--ink)} a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent-soft);outline-offset:3px}
+img,video{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto}
+.dark{background:var(--ink);color:var(--paper)}
+.sand{background:var(--sand)}
+section{padding:96px 24px}
+h2{font-size:clamp(30px,5vw,42px);letter-spacing:-1px;margin-bottom:12px}
+.lead{margin:0 0 40px;font-size:18px;color:var(--muted);max-width:640px}
+.dark .lead{color:#C9C7C1}
+.eyebrow{margin:0 0 16px;font-size:14px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:16px 28px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;border:0;font-family:inherit;cursor:pointer}
+.btn-accent{background:var(--accent);color:#fff} .btn-accent:hover{color:#fff;filter:brightness(1.08)}
+.btn-ghost{border:1px solid #5A5B60;color:var(--paper)} .btn-ghost:hover{color:var(--paper);border-color:var(--paper)}
+.btn-ink{background:var(--ink);color:var(--paper)} .btn-ink:hover{color:var(--paper)}
+
+/* Header */
+.site-head .wrap{padding:20px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;letter-spacing:-.5px;color:var(--paper);text-decoration:none}
+.brand span{color:var(--accent)} .brand:hover{color:var(--paper)}
+.nav{display:flex;flex-wrap:wrap;gap:24px;font-size:15px}
+.nav a{color:var(--paper);text-decoration:none} .nav a:hover{color:var(--accent-soft)}
+.site-head .btn{padding:12px 20px;font-size:15px}
+@media (max-width:760px){.nav{display:none}}
+
+/* Hero */
+.hero{padding:72px 24px 96px}
+.hero .wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.hero-text{flex:999 1 560px;min-width:0}
+.hero h1{font-size:clamp(36px,7vw,60px);line-height:1.05;letter-spacing:-1.5px;margin-bottom:24px}
+.hero p.sub{margin:0 0 32px;font-size:19px;line-height:1.6;color:#C9C7C1;max-width:620px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.badge{margin-top:32px;display:inline-flex;align-items:center;gap:16px;background:var(--card);border-radius:14px;padding:12px 20px 12px 12px}
+.badge img{width:72px;height:72px;border-radius:50%;object-fit:cover;background:#fff;flex:none}
+.badge b{display:block;font-size:16px}
+.badge small{display:block;font-size:14px;color:var(--muted-dark);margin-top:4px}
+.tiles{flex:1 1 320px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{background:var(--card);border-radius:12px;padding:24px}
+.tile b{display:block;font-family:'Space Grotesk',sans-serif;font-size:22px}
+.tile span{display:block;font-size:14px;color:var(--muted-dark);margin-top:6px}
+.tile.hot{background:var(--accent)} .tile.hot span{color:#fff}
+
+/* Services */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px}
+.card .no{width:44px;height:44px;border-radius:10px;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700}
+.card h3{margin:20px 0 8px;font-size:22px}
+.card p{margin:0;font-size:16px;line-height:1.6;color:var(--muted)}
+
+/* Sectors */
+.pills{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:0;padding:0}
+.pills li{background:#fff;border-radius:999px;padding:14px 24px;font-size:17px;font-weight:500}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px;list-style:none;margin:0;padding:0}
+.steps li{border-top:3px solid var(--ink);padding-top:20px}
+.steps .n{font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:700;color:var(--accent)}
+.steps h3{margin:8px 0;font-size:22px}
+.steps p{margin:0;font-size:16px;line-height:1.6;color:var(--muted)}
+
+/* Film */
+.film .wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.film-text{flex:1 1 420px;min-width:0}
+.film-text .lead{margin-bottom:32px;line-height:1.6;max-width:520px}
+.film-video{flex:0 1 360px;min-width:0;display:flex;justify-content:center}
+.film-video video{width:100%;max-width:360px;aspect-ratio:9/16;border-radius:16px;background:var(--ink);display:block}
+
+/* Plans */
+.plan{background:var(--card);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:16px}
+.plan .tag{font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent-soft)}
+.plan h3{font-size:28px}
+.plan .price{font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700}
+.plan .price small{font-size:16px;font-weight:500;color:var(--muted-dark)}
+.plan ul{margin:0;padding:0;list-style:none;font-size:16px;line-height:1.7;color:#D6D4CE}
+.plan ul li::before{content:"• "}
+.plan .btn{margin-top:auto;background:var(--paper);color:var(--ink);padding:14px}
+
+/* Contact */
+.contact .wrap{display:flex;flex-wrap:wrap;gap:48px}
+.contact-info{flex:1 1 360px;min-width:0}
+.contact-info .lead{margin-bottom:32px;line-height:1.6}
+.contact-info dl{display:grid;gap:14px;font-size:17px;margin:0}
+.contact-info dt{font-weight:700;display:inline} .contact-info dd{display:inline;margin:0}
+form{flex:1 1 420px;min-width:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600}
+input{padding:14px;border:1px solid #CFCBC1;border-radius:8px;font-size:16px;font-family:inherit;color:var(--ink);background:#fff}
+form .note{margin:0;font-size:14px;color:var(--muted)}
+
+footer{padding:32px 24px;font-size:14px;color:var(--muted-dark)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+footer b{font-family:'Space Grotesk',sans-serif;color:var(--paper)}
+
+@media (max-width:560px){
+  section{padding:64px 16px}
+  .hero{padding:48px 16px 64px}
+  .site-head .wrap{padding:16px}
+  form{padding:24px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head dark">
+  <div class="wrap">
+    <a class="brand" href="#">SyntArt<span> Studio</span></a>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#sektorler">Sektörler</a>
+      <a href="#film">Tanıtım Filmi</a>
+      <a href="#paketler">Paketler</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="btn btn-accent" data-wa="Merhaba, SyntArt Studio hakkında bilgi almak istiyorum." href="https://wa.me/905013650643">WhatsApp'tan Yaz</a>
+  </div>
+</header>
+
+<main>
+<section class="hero dark">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="eyebrow">İzmir · Karşıyaka · Bostanlı</p>
+      <h1>İşletmenizi Google'da ve sosyal medyada öne çıkarıyoruz.</h1>
+      <p class="sub">Google Ads, Instagram reklamları, tasarım ve baskı tek çatı altında. İzmir'deki yerel işletmeler için reklamdan broşüre kadar her şeyi biz hazırlıyoruz.</p>
+      <div class="btns">
+        <a class="btn btn-accent" href="#iletisim">Ücretsiz Reklam Analizi Al</a>
+        <a class="btn btn-ghost" href="#paketler">Paketleri İncele</a>
+      </div>
+      <div class="badge">
+        <img src="assets/google-ads-rozet.jpg" alt="Google Ads AI-Powered Performance sertifika rozeti" width="72" height="72">
+        <div>
+          <b>Google Ads Sertifikalı</b>
+          <small>AI-Powered Performance Ads · Sertifika No: 202955903</small>
+        </div>
+      </div>
+    </div>
+    <div class="tiles">
+      <div class="tile"><b>Google Ads</b><span>Aramada en üstte</span></div>
+      <div class="tile"><b>Instagram</b><span>Reklam ve içerik</span></div>
+      <div class="tile"><b>Tasarım</b><span>Logo, görsel, video</span></div>
+      <div class="tile hot"><b>Baskı</b><span>Broşür, afiş, kartvizit</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="hizmetler">
+  <div class="wrap">
+    <h2>Hizmetlerimiz</h2>
+    <p class="lead">Müşteri bulmanız için gereken her şey, tek ekipten.</p>
+    <div class="grid">
+      <article class="card"><div class="no">01</div><h3>Google Ads Yönetimi</h3><p>Müşterileriniz "İzmir" diye arattığında en üstte çıkın. Kampanya kurulumu, anahtar kelime ve bütçe takibi bizde.</p></article>
+      <article class="card"><div class="no">02</div><h3>Instagram ve Facebook Reklamları</h3><p>Bölgenizdeki doğru kitleye ulaşan, dikkat çeken reklamlar ve hedefleme.</p></article>
+      <article class="card"><div class="no">03</div><h3>Google İşletme Profili</h3><p>Haritalarda görünür olun: profil kurulumu, fotoğraflar, yorum stratejisi.</p></article>
+      <article class="card"><div class="no">04</div><h3>Web Sitesi</h3><p>Hızlı, mobil uyumlu, WhatsApp ve teklif butonlu tanıtım siteleri.</p></article>
+      <article class="card"><div class="no">05</div><h3>Logo ve Görsel Tasarım</h3><p>Kurumsal kimlik, sosyal medya görselleri ve kısa videolar.</p></article>
+      <article class="card"><div class="no">06</div><h3>Baskı Hizmetleri</h3><p>Broşür, afiş, kartvizit, menü ve dijital sanat baskıları, Bostanlı stüdyomuzda.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="sektorler" class="sand">
+  <div class="wrap">
+    <h2>Kimlerle çalışıyoruz?</h2>
+    <p class="lead">Her sektörün müşterisi farklı arar. Kampanyalarınızı sektörünüze ve Google kurallarına uygun kuruyoruz.</p>
+    <ul class="pills">
+      <li>Spa ve masaj salonları</li><li>Güzellik merkezleri</li><li>Kuaförler</li><li>Kafe ve restoranlar</li>
+      <li>Klinikler</li><li>Spor salonları</li><li>Butikler</li><li>Emlak ofisleri</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 style="margin-bottom:40px">Nasıl çalışıyoruz?</h2>
+    <ol class="steps">
+      <li><div class="n">ADIM 1</div><h3>Ücretsiz analiz</h3><p>İşletmenizin mevcut görünürlüğünü inceliyoruz.</p></li>
+      <li><div class="n">ADIM 2</div><h3>Plan ve bütçe</h3><p>Hedefinize uygun kanal ve bütçeyi birlikte belirliyoruz.</p></li>
+      <li><div class="n">ADIM 3</div><h3>Yayın</h3><p>Reklamları, görselleri ve sayfaları hazırlayıp yayına alıyoruz.</p></li>
+      <li><div class="n">ADIM 4</div><h3>Aylık rapor</h3><p>Sonuçları sade bir raporla paylaşıp kampanyayı geliştiriyoruz.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="film" class="film sand">
+  <div class="wrap">
+    <div class="film-text">
+      <p class="eyebrow">Tanıtım Filmi</p>
+      <h2>Müşteriniz sizi arıyor. Bulabiliyor mu?</h2>
+      <p class="lead">25 saniyede SyntArt Studio: Google ve Instagram reklamları, tasarım ve aylık rapor tek ekipten. Sesi açarak izleyin.</p>
+      <a class="btn btn-ink" data-wa="Merhaba, ücretsiz reklam analizi almak istiyorum." href="https://wa.me/905013650643">Ücretsiz Analiz İçin Yazın</a>
+    </div>
+    <div class="film-video">
+      <video src="assets/tanitim-filmi.mp4" poster="assets/tanitim-kapak.jpg" controls playsinline preload="metadata" aria-label="SyntArt Studio tanıtım filmi, Türkçe seslendirmeli"></video>
+    </div>
+  </div>
+</section>
+
+<section id="paketler" class="dark">
+  <div class="wrap">
+    <h2>Paketler</h2>
+    <p class="lead">Aylık yönetim ücreti ile reklam bütçesi ayrıdır. Reklam bütçesi doğrudan Google veya Meta'ya ödenir.</p>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+      <article class="plan">
+        <div class="tag">Başlangıç</div>
+        <h3>Görünür Ol</h3>
+        <div class="price">7.500 ₺<small> / ay</small></div>
+        <ul><li>Google İşletme Profili kurulumu</li><li>Tek kanal reklam (Google veya Instagram)</li><li>Aylık kısa rapor</li></ul>
+        <a class="btn" data-wa="Merhaba, Görünür Ol paketi için teklif almak istiyorum." href="#iletisim">Teklif İste</a>
+      </article>
+      <article class="plan">
+        <div class="tag">En çok tercih edilen</div>
+        <h3>Büyüme</h3>
+        <div class="price">17.500 ₺<small> / ay</small></div>
+        <ul><li>Google Ads + Instagram reklamları</li><li>Ayda 8 reklam görseli</li><li>İşletme profili yönetimi</li><li>Aylık detaylı rapor</li></ul>
+        <a class="btn" data-wa="Merhaba, Büyüme paketi için teklif almak istiyorum." href="#iletisim">Teklif İste</a>
+      </article>
+      <article class="plan">
+        <div class="tag">Tam hizmet</div>
+        <h3>SyntArt 360</h3>
+        <div class="price">27.500 ₺<small> / ay</small></div>
+        <ul><li>Büyüme paketindeki her şey</li><li>Tanıtım web sitesi</li><li>Logo / kurumsal kimlik yenileme</li><li>Baskı materyallerinde indirim</li><li>En az 6 aylık çalışma</li></ul>
+        <a class="btn" data-wa="Merhaba, SyntArt 360 paketi için teklif almak istiyorum." href="#iletisim">Teklif İste</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="iletisim" class="contact">
+  <div class="wrap">
+    <div class="contact-info">
+      <h2>Ücretsiz reklam analizi</h2>
+      <p class="lead">İşletmenizin Google'da ve Instagram'da nasıl göründüğüne bakalım, size uygun yol haritasını ücretsiz çıkaralım.</p>
+      <dl>
+        <div><dt>Telefon / WhatsApp:</dt> <dd><a href="tel:+905013650643">0501 365 06 43</a></dd></div>
+        <div><dt>E-posta:</dt> <dd><a href="mailto:syntartstudio@gmail.com">syntartstudio@gmail.com</a></dd></div>
+        <div><dt>Adres:</dt> <dd>Bostanlı, Karşıyaka / İzmir</dd></div>
+      </dl>
+    </div>
+    <form id="analiz-formu">
+      <label>İşletme adı<input name="isletme" type="text" required autocomplete="organization"></label>
+      <label>Sektör<input name="sektor" type="text" placeholder="Örn. spa, kafe, klinik"></label>
+      <label>Telefon<input name="telefon" type="tel" autocomplete="tel"></label>
+      <button class="btn btn-accent" type="submit">Analiz Talebi Gönder</button>
+      <p class="note">Gönder'e basınca mesajınız WhatsApp'ta hazır açılır.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <div><b>SyntArt Studio</b> · Dijital sanat, baskı ve reklam · İzmir</div>
+    <div>© 2026 SyntArt Studio</div>
+  </div>
+</footer>
+
+<script>
+var PHONE = "905013650643";
+function wa(text){ return "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(text); }
+document.querySelectorAll("[data-wa]").forEach(function(a){
+  if (a.getAttribute("href").charAt(0) !== "#") a.href = wa(a.dataset.wa);
+  a.addEventListener("click", function(){
+    var form = document.getElementById("analiz-formu");
+    var plan = a.closest(".plan");
+    if (plan) form.dataset.paket = plan.querySelector("h3").textContent;
+  });
+});
+document.getElementById("analiz-formu").addEventListener("submit", function(e){
+  e.preventDefault();
+  var f = e.target;
+  var msg = "Merhaba, ücretsiz reklam analizi istiyorum.\nİşletme: " + f.isletme.value;
+  if (f.sektor.value) msg += "\nSektör: " + f.sektor.value;
+  if (f.telefon.value) msg += "\nTelefon: " + f.telefon.value;
+  if (f.dataset.paket) msg += "\nİlgilendiğim paket: " + f.dataset.paket;
+  window.open(wa(msg), "_blank", "noopener");
+});
+</script>
+</body>
+</html>
