@@ -110,6 +110,14 @@ h2{font-size:clamp(30px,5vw,42px);letter-spacing:-1px;margin-bottom:12px}
 .plan .btn{margin-top:auto;background:var(--paper);color:var(--ink);padding:14px}
 
 /* Contact */
+.about .wrap{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+.about-photo{flex:0 1 340px;min-width:0}
+.about-photo img{width:100%;max-width:340px;aspect-ratio:3/4;object-fit:cover;border-radius:16px;display:block;filter:grayscale(1)}
+.about-text{flex:1 1 420px;min-width:0}
+.about-text p{font-size:18px;line-height:1.65;color:var(--muted);margin:0 0 18px;max-width:600px}
+.about-list{list-style:none;padding:0;margin:8px 0 32px;display:grid;gap:12px;font-size:17px}
+.about-list li{padding-left:28px;position:relative}
+.about-list li::before{content:"";position:absolute;left:0;top:.55em;width:12px;height:12px;border-radius:50%;background:var(--accent)}
 .contact .wrap{display:flex;flex-wrap:wrap;gap:48px}
 .contact-info{flex:1 1 360px;min-width:0}
 .contact-info .lead{margin-bottom:32px;line-height:1.6}
@@ -142,6 +150,7 @@ footer b{font-family:'Space Grotesk',sans-serif;color:var(--paper)}
       <a href="#sektorler">Sektörler</a>
       <a href="#film">Tanıtım Filmi</a>
       <a href="#paketler">Paketler</a>
+      <a href="#hakkimda">Hakkımda</a>
       <a href="#iletisim">İletişim</a>
     </nav>
     <a class="btn btn-accent" data-wa="Merhaba, SyntArt Studio hakkında bilgi almak istiyorum." href="https://wa.me/905013650643">WhatsApp'tan Yaz</a>
@@ -254,6 +263,24 @@ footer b{font-family:'Space Grotesk',sans-serif;color:var(--paper)}
         <ul><li>Büyüme paketindeki her şey</li><li>Tanıtım web sitesi</li><li>Logo / kurumsal kimlik yenileme</li><li>Baskı materyallerinde indirim</li><li>En az 6 aylık çalışma</li></ul>
         <a class="btn" data-wa="Merhaba, SyntArt 360 paketi için teklif almak istiyorum." href="#iletisim">Teklif İste</a>
       </article>
+    </div>
+  </div>
+</section>
+
+<section id="hakkimda" class="about sand">
+  <div class="wrap">
+    <div class="about-photo"><img src="assets/serdar-guvenc.jpg" width="480" height="640" loading="lazy" alt="SyntArt Studio kurucusu Serdar Güvenç"></div>
+    <div class="about-text">
+      <p class="eyebrow">Hakkımda</p>
+      <h2>Merhaba, ben Serdar.</h2>
+      <p>SyntArt Studio'nun kurucusuyum. Bostanlı'daki stüdyomda Karşıyaka ve İzmir'deki yerel işletmelerin Google'da ve sosyal medyada daha çok müşteriye ulaşmasına yardım ediyorum.</p>
+      <p>Bu işe dijital sanatçı olarak başladım. Bu yüzden reklamlarınızın yalnızca doğru kişiye ulaşmasına değil, göze çarpan görsellerle öne çıkmasına da özen gösteriyorum.</p>
+      <ul class="about-list">
+        <li>Google Ads "Yapay Zeka Destekli Performans Reklamları" sertifikası</li>
+        <li>Sizinle doğrudan ben çalışırım, aracı yok</li>
+        <li>Her ay sade bir raporla neye ne harcandığını görürsünüz</li>
+      </ul>
+      <a class="btn btn-accent" data-wa="Merhaba Serdar Bey, işletmem için görüşmek istiyorum." href="https://wa.me/905013650643">WhatsApp'tan Benimle Konuşun</a>
     </div>
   </div>
 </section>
