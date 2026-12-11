@@ -100,6 +100,12 @@ h2{font-size:clamp(30px,5vw,42px);letter-spacing:-1px;margin-bottom:12px}
 .film-video video{width:100%;max-width:360px;aspect-ratio:9/16;border-radius:16px;background:var(--ink);display:block}
 
 /* Plans */
+.launch{display:inline-block;margin:0 0 16px;padding:10px 16px;border-radius:8px;background:rgba(194,54,31,.18);border:1px solid var(--accent);color:var(--paper);font-size:15px}
+.extras{margin-top:40px;padding-top:32px;border-top:1px solid #3A3B41}
+.extras h3{font-size:22px;margin:0 0 20px}
+.extras-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:24px}
+.extras-grid div{background:var(--card);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:6px}
+.extras-grid span{color:#C9C7C1;font-size:15px}
 .plan{background:var(--card);border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:16px}
 .plan .tag{font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent-soft)}
 .plan h3{font-size:28px}
@@ -241,29 +247,39 @@ footer b{font-family:'Space Grotesk',sans-serif;color:var(--paper)}
 <section id="paketler" class="dark">
   <div class="wrap">
     <h2>Paketler</h2>
+    <p class="launch"><b>Bostanlı &amp; Karşıyaka lansman dönemi:</b> Aşağıdaki tanışma fiyatları ilk 5 işletme için geçerlidir.</p>
     <p class="lead">Aylık yönetim ücreti ile reklam bütçesi ayrıdır. Reklam bütçesi doğrudan Google veya Meta'ya ödenir.</p>
     <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
       <article class="plan">
-        <div class="tag">Başlangıç</div>
-        <h3>Görünür Ol</h3>
-        <div class="price">7.500 ₺<small> / ay</small></div>
-        <ul><li>Google İşletme Profili kurulumu</li><li>Tek kanal reklam (Google veya Instagram)</li><li>Aylık kısa rapor</li></ul>
-        <a class="btn" data-wa="Merhaba, Görünür Ol paketi için teklif almak istiyorum." href="#iletisim">Teklif İste</a>
+        <div class="tag">Tanışma · Taahhüt yok</div>
+        <h3>Hızlı Başlangıç</h3>
+        <div class="price">4.500 ₺<small> / tek seferlik</small></div>
+        <ul><li>Google İşletme Profili (Haritalar) kurulumu ve düzenlenmesi</li><li>1 reklam kampanyası kurulumu (Google veya Instagram)</li><li>3 hazır reklam görseli</li><li>30 gün sonunda memnunsanız aylık yönetime geçersiniz</li></ul>
+        <a class="btn" data-wa="Merhaba, Hızlı Başlangıç paketi için bilgi almak istiyorum." href="#iletisim">Teklif İste</a>
       </article>
       <article class="plan">
         <div class="tag">En çok tercih edilen</div>
-        <h3>Büyüme</h3>
-        <div class="price">17.500 ₺<small> / ay</small></div>
-        <ul><li>Google Ads + Instagram reklamları</li><li>Ayda 8 reklam görseli</li><li>İşletme profili yönetimi</li><li>Aylık detaylı rapor</li></ul>
-        <a class="btn" data-wa="Merhaba, Büyüme paketi için teklif almak istiyorum." href="#iletisim">Teklif İste</a>
+        <h3>Yerel Büyüme</h3>
+        <div class="price">9.500 ₺<small> / ay</small></div>
+        <ul><li>Tek kanal reklam yönetimi (Google Ads veya Instagram)</li><li>Ayda 4 reklam görseli</li><li>Google Haritalar profili takibi</li><li>Aylık sade rapor</li></ul>
+        <a class="btn" data-wa="Merhaba, Yerel Büyüme paketi için teklif almak istiyorum." href="#iletisim">Teklif İste</a>
       </article>
       <article class="plan">
-        <div class="tag">Tam hizmet</div>
-        <h3>SyntArt 360</h3>
-        <div class="price">27.500 ₺<small> / ay</small></div>
-        <ul><li>Büyüme paketindeki her şey</li><li>Tanıtım web sitesi</li><li>Logo / kurumsal kimlik yenileme</li><li>Baskı materyallerinde indirim</li><li>En az 6 aylık çalışma</li></ul>
-        <a class="btn" data-wa="Merhaba, SyntArt 360 paketi için teklif almak istiyorum." href="#iletisim">Teklif İste</a>
+        <div class="tag">Google + Meta</div>
+        <h3>Tam Performans</h3>
+        <div class="price">15.500 ₺<small> / ay</small></div>
+        <ul><li>Google Ads + Instagram/Facebook reklamları</li><li>Ayda 8 reklam görseli</li><li>Google Haritalar profili yönetimi</li><li>Aylık detaylı rapor</li></ul>
+        <a class="btn" data-wa="Merhaba, Tam Performans paketi için teklif almak istiyorum." href="#iletisim">Teklif İste</a>
       </article>
+    </div>
+    <div class="extras">
+      <h3>Tek seferlik kurulum ve baskı hizmetleri</h3>
+      <div class="extras-grid">
+        <div><b>Tanıtım web sitesi</b><span>12.000 ₺'den başlayan fiyatlarla</span></div>
+        <div><b>Logo ve kurumsal kimlik</b><span>6.500 ₺'den başlayan fiyatlarla</span></div>
+        <div><b>Baskı işleri</b><span>Kartvizit, broşür, afiş, kanvas · İşe göre teklif</span></div>
+      </div>
+      <a class="btn btn-ghost" data-wa="Merhaba, web sitesi / logo / baskı için teklif almak istiyorum." href="#iletisim">Bu hizmetler için teklif iste</a>
     </div>
   </div>
 </section>
