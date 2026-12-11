@@ -64,6 +64,9 @@ h2{font-size:clamp(30px,5vw,42px);letter-spacing:-1px;margin-bottom:12px}
 .hero h1{font-size:clamp(36px,7vw,60px);line-height:1.05;letter-spacing:-1.5px;margin-bottom:24px}
 .hero p.sub{margin:0 0 32px;font-size:19px;line-height:1.6;color:#C9C7C1;max-width:620px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
+a.badge{color:inherit;text-decoration:none;transition:border-color .2s,transform .2s}
+a.badge:hover{transform:translateY(-2px)}
+.badge .verify{color:var(--accent-soft);font-weight:600;margin-top:4px}
 .badge{margin-top:32px;display:inline-flex;align-items:center;gap:16px;background:var(--card);border-radius:14px;padding:12px 20px 12px 12px}
 .badge img{width:72px;height:72px;border-radius:50%;object-fit:cover;background:#fff;flex:none}
 .badge b{display:block;font-size:16px}
@@ -175,13 +178,14 @@ footer b{font-family:'Space Grotesk',sans-serif;color:var(--paper)}
         <a class="btn btn-accent" href="#iletisim">Ücretsiz Reklam Analizi Al</a>
         <a class="btn btn-ghost" href="#paketler">Paketleri İncele</a>
       </div>
-      <div class="badge">
+      <a class="badge" href="https://skillshop.credential.net/2f489869-f20c-4f6b-a6c3-37ae79b8844b" target="_blank" rel="noopener" title="Sertifikayı Google Skillshop'ta doğrulayın">
         <img src="assets/google-ads-rozet.jpg" alt="Google Ads AI-Powered Performance sertifika rozeti" width="72" height="72">
         <div>
           <b>Google Ads Sertifikalı</b>
           <small>AI-Powered Performance Ads · Sertifika No: 202955903</small>
+          <small class="verify">Sertifikayı doğrula ↗</small>
         </div>
-      </div>
+      </a>
     </div>
     <div class="tiles">
       <div class="tile"><b>Google Ads</b><span>Aramada en üstte</span></div>
@@ -293,7 +297,7 @@ footer b{font-family:'Space Grotesk',sans-serif;color:var(--paper)}
       <p>SyntArt Studio'nun kurucusuyum. Bostanlı'daki stüdyomda Karşıyaka ve İzmir'deki yerel işletmelerin Google'da ve sosyal medyada daha çok müşteriye ulaşmasına yardım ediyorum.</p>
       <p>Bu işe dijital sanatçı olarak başladım. Bu yüzden reklamlarınızın yalnızca doğru kişiye ulaşmasına değil, göze çarpan görsellerle öne çıkmasına da özen gösteriyorum.</p>
       <ul class="about-list">
-        <li>Google Ads "Yapay Zeka Destekli Performans Reklamları" sertifikası</li>
+        <li>Google Ads "Yapay Zeka Destekli Performans Reklamları" sertifikası (<a href="https://skillshop.credential.net/2f489869-f20c-4f6b-a6c3-37ae79b8844b" target="_blank" rel="noopener">doğrula</a>)</li>
         <li>Sizinle doğrudan ben çalışırım, aracı yok</li>
         <li>Her ay sade bir raporla neye ne harcandığını görürsünüz</li>
       </ul>
