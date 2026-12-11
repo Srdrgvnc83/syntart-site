@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SyntArt Studio | İzmir Google Ads, Instagram Reklam, Tasarım ve Baskı</title>
 <meta name="description" content="Bostanlı, Karşıyaka'da yerel işletmeler için Google Ads, Instagram reklamları, web sitesi, tasarım ve baskı. Ücretsiz reklam analizi için WhatsApp'tan yazın.">
-<meta property="og:title" content="SyntArt Studio | İşletmenizi Google'da ve sosyal medyada öne çıkarıyoruz">
+<meta property="og:title" content="SyntArt Studio | İşletmenizi Google'da ve sosyal medyada öne çıkarıyorum">
 <meta property="og:description" content="Google Ads, Instagram reklamları, tasarım ve baskı tek çatı altında. İzmir, Karşıyaka, Bostanlı.">
 <link rel="canonical" href="https://syntartstudio.com/">
 <meta property="og:url" content="https://syntartstudio.com/">
@@ -79,6 +79,28 @@ a.badge:hover{transform:translateY(-2px)}
 
 /* Services */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.works{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.work{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.work-vis{height:280px;display:flex;align-items:center;justify-content:center;background:var(--sand);padding:20px}
+.work-body{padding:24px}
+.work-tag{font-size:13px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:var(--accent)}
+.work h3{margin:8px 0;font-size:20px}
+.work p{margin:0;font-size:15px;line-height:1.6;color:var(--muted)}
+.ig-post{width:200px;background:#fff;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.12);overflow:hidden;font-size:12px}
+.ig-top{display:flex;align-items:center;gap:6px;padding:8px}.ig-top small{color:#888;margin-left:auto}
+.ig-av{width:20px;height:20px;border-radius:50%;background:var(--accent)}
+.ig-img{height:170px;background:linear-gradient(160deg,#6B4226,#C68B59);color:#fff;padding:14px;display:flex;flex-direction:column;justify-content:space-between}
+.ig-img span{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px;line-height:1.15}.ig-img em{font-style:normal;font-size:11px;opacity:.9}
+.ig-cta{padding:9px;font-weight:600;color:#0a66c2;border-top:1px solid #eee}
+.map-card{width:230px;background:#fff;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.12);padding:16px;font-size:13px}
+.map-card small{display:block;color:#666;margin:2px 0 10px}.map-card ul{margin:0;padding:0;list-style:none;line-height:1.9}
+.map-card li.ok::before{content:"✓ ";color:#1E8E3E;font-weight:700}
+.rep{width:230px;background:#fff;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,.12);padding:14px;font-size:13px}
+.rep-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}.rep-h small{color:var(--accent);font-weight:600}
+.rep-row{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid #eee}
+.rep-bars{display:flex;align-items:flex-end;gap:8px;height:60px;margin:10px 0}.rep-bars i{flex:1;background:var(--ink);border-radius:3px 3px 0 0}
+.rep-note{font-size:11px;color:#666}
+footer .legal-id{display:flex;flex-direction:column;gap:4px}
 .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px}
 .card .no{width:44px;height:44px;border-radius:10px;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700}
 .card h3{margin:20px 0 8px;font-size:22px}
@@ -159,7 +181,7 @@ footer b{font-family:'Space Grotesk',sans-serif;color:var(--paper)}
       <a href="#hizmetler">Hizmetler</a>
       <a href="#sektorler">Sektörler</a>
       <a href="#film">Tanıtım Filmi</a>
-      <a href="#paketler">Paketler</a>
+      <a href="#ornekler">Örnekler</a><a href="#paketler">Paketler</a>
       <a href="#hakkimda">Hakkımda</a>
       <a href="#iletisim">İletişim</a>
     </nav>
@@ -172,8 +194,8 @@ footer b{font-family:'Space Grotesk',sans-serif;color:var(--paper)}
   <div class="wrap">
     <div class="hero-text">
       <p class="eyebrow">İzmir · Karşıyaka · Bostanlı</p>
-      <h1>İşletmenizi Google'da ve sosyal medyada öne çıkarıyoruz.</h1>
-      <p class="sub">Google Ads, Instagram reklamları, tasarım ve baskı tek çatı altında. İzmir'deki yerel işletmeler için reklamdan broşüre kadar her şeyi biz hazırlıyoruz.</p>
+      <h1>İşletmenizi Google'da ve sosyal medyada öne çıkarıyorum.</h1>
+      <p class="sub">Google Ads, Instagram reklamları, tasarım ve baskı tek çatı altında. İzmir'deki yerel işletmeler için reklamdan broşüre kadar her şeyi Bostanlı'daki stüdyomda ben hazırlıyorum.</p>
       <div class="btns">
         <a class="btn btn-accent" href="#iletisim">Ücretsiz Reklam Analizi Al</a>
         <a class="btn btn-ghost" href="#paketler">Paketleri İncele</a>
@@ -199,37 +221,37 @@ footer b{font-family:'Space Grotesk',sans-serif;color:var(--paper)}
 <section id="hizmetler">
   <div class="wrap">
     <h2>Hizmetlerimiz</h2>
-    <p class="lead">Müşteri bulmanız için gereken her şey, tek ekipten.</p>
+    <p class="lead">Müşteri bulmanız için gereken her şey, tek elden.</p>
     <div class="grid">
-      <article class="card"><div class="no">01</div><h3>Google Ads Yönetimi</h3><p>Müşterileriniz "İzmir" diye arattığında en üstte çıkın. Kampanya kurulumu, anahtar kelime ve bütçe takibi bizde.</p></article>
+      <article class="card"><div class="no">01</div><h3>Google Ads Yönetimi</h3><p>Müşterileriniz "İzmir" diye arattığında en üstte çıkın. Kampanya kurulumu, anahtar kelime ve bütçe takibi bende.</p></article>
       <article class="card"><div class="no">02</div><h3>Instagram ve Facebook Reklamları</h3><p>Bölgenizdeki doğru kitleye ulaşan, dikkat çeken reklamlar ve hedefleme.</p></article>
       <article class="card"><div class="no">03</div><h3>Google İşletme Profili</h3><p>Haritalarda görünür olun: profil kurulumu, fotoğraflar, yorum stratejisi.</p></article>
       <article class="card"><div class="no">04</div><h3>Web Sitesi</h3><p>Hızlı, mobil uyumlu, WhatsApp ve teklif butonlu tanıtım siteleri.</p></article>
       <article class="card"><div class="no">05</div><h3>Logo ve Görsel Tasarım</h3><p>Kurumsal kimlik, sosyal medya görselleri ve kısa videolar.</p></article>
-      <article class="card"><div class="no">06</div><h3>Baskı Hizmetleri</h3><p>Broşür, afiş, kartvizit, menü ve dijital sanat baskıları, Bostanlı stüdyomuzda.</p></article>
+      <article class="card"><div class="no">06</div><h3>Baskı Hizmetleri</h3><p>Broşür, afiş, kartvizit, menü ve dijital sanat baskıları, Bostanlı'daki stüdyomda.</p></article>
     </div>
   </div>
 </section>
 
 <section id="sektorler" class="sand">
   <div class="wrap">
-    <h2>Kimlerle çalışıyoruz?</h2>
-    <p class="lead">Her sektörün müşterisi farklı arar. Kampanyalarınızı sektörünüze ve Google kurallarına uygun kuruyoruz.</p>
+    <h2>Kimlerle çalışıyorum?</h2>
+    <p class="lead">Her sektörün müşterisi farklı arar. Kampanyalarınızı sektörünüze ve Google kurallarına uygun kuruyorum.</p>
     <ul class="pills">
-      <li>Spa ve masaj salonları</li><li>Güzellik merkezleri</li><li>Kuaförler</li><li>Kafe ve restoranlar</li>
-      <li>Klinikler</li><li>Spor salonları</li><li>Butikler</li><li>Emlak ofisleri</li>
+      <li>Kafe ve restoranlar</li><li>Güzellik merkezleri</li><li>Emlak ofisleri</li><li>Butikler</li>
+      <li>Kuaförler</li><li>Spor salonları</li><li>Klinikler (mevzuata uygun bilgilendirme ve harita görünürlüğü)</li>
     </ul>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2 style="margin-bottom:40px">Nasıl çalışıyoruz?</h2>
+    <h2 style="margin-bottom:40px">Nasıl çalışıyorum?</h2>
     <ol class="steps">
-      <li><div class="n">ADIM 1</div><h3>Ücretsiz analiz</h3><p>İşletmenizin mevcut görünürlüğünü inceliyoruz.</p></li>
+      <li><div class="n">ADIM 1</div><h3>Ücretsiz analiz</h3><p>İşletmenizin mevcut görünürlüğünü inceliyorum.</p></li>
       <li><div class="n">ADIM 2</div><h3>Plan ve bütçe</h3><p>Hedefinize uygun kanal ve bütçeyi birlikte belirliyoruz.</p></li>
-      <li><div class="n">ADIM 3</div><h3>Yayın</h3><p>Reklamları, görselleri ve sayfaları hazırlayıp yayına alıyoruz.</p></li>
-      <li><div class="n">ADIM 4</div><h3>Aylık rapor</h3><p>Sonuçları sade bir raporla paylaşıp kampanyayı geliştiriyoruz.</p></li>
+      <li><div class="n">ADIM 3</div><h3>Yayın</h3><p>Reklamları, görselleri ve sayfaları hazırlayıp yayına alıyorum.</p></li>
+      <li><div class="n">ADIM 4</div><h3>Aylık rapor</h3><p>Sonuçları sade bir raporla paylaşıp kampanyayı geliştiriyorum.</p></li>
     </ol>
   </div>
 </section>
@@ -239,11 +261,60 @@ footer b{font-family:'Space Grotesk',sans-serif;color:var(--paper)}
     <div class="film-text">
       <p class="eyebrow">Tanıtım Filmi</p>
       <h2>Müşteriniz sizi arıyor. Bulabiliyor mu?</h2>
-      <p class="lead">25 saniyede SyntArt Studio: Google ve Instagram reklamları, tasarım ve aylık rapor tek ekipten. Sesi açarak izleyin.</p>
+      <p class="lead">25 saniyede SyntArt Studio: Google ve Instagram reklamları, tasarım ve aylık rapor tek elden. Sesi açarak izleyin.</p>
       <a class="btn btn-ink" data-wa="Merhaba, ücretsiz reklam analizi almak istiyorum." href="https://wa.me/905013650643">Ücretsiz Analiz İçin Yazın</a>
     </div>
     <div class="film-video">
       <video src="assets/tanitim-filmi.mp4" poster="assets/tanitim-kapak.jpg" controls playsinline preload="metadata" aria-label="SyntArt Studio tanıtım filmi, Türkçe seslendirmeli"></video>
+    </div>
+  </div>
+</section>
+
+<section id="ornekler">
+  <div class="wrap">
+    <h2>Örnek Çalışmalar</h2>
+    <p class="lead">Size neler teslim ettiğimi görebilmeniz için hazırladığım temsili örnekler. Gerçek müşteri çalışmalarını, işletmelerin onayıyla buraya ekleyeceğim.</p>
+    <div class="grid works">
+      <article class="work">
+        <div class="work-vis ig">
+          <div class="ig-post">
+            <div class="ig-top"><span class="ig-av"></span><b>ornekkafe</b><small>Sponsorlu</small></div>
+            <div class="ig-img"><span>Bostanlı'da<br>güne kahveyle<br>başlayın ☕</span><em>Sabah 08:00–11:00 · Kahvaltı tabağı</em></div>
+            <div class="ig-cta">Yol tarifi al ›</div>
+          </div>
+        </div>
+        <div class="work-body"><div class="work-tag">Instagram reklamı</div><h3>Yerel Kafe Instagram Reklam Kreatifi</h3><p>Kafenin 3 km çevresindeki kişilere gösterilen, tek mesajlı ve "Yol tarifi al" butonlu reklam görseli.</p></div>
+      </article>
+      <article class="work">
+        <div class="work-vis maps">
+          <div class="map-card">
+            <b>Örnek Güzellik Merkezi</b>
+            <small>Güzellik salonu · Karşıyaka</small>
+            <ul>
+              <li class="ok">Doğru ana kategori</li>
+              <li class="ok">Hizmetler ve fiyat aralıkları</li>
+              <li class="ok">Güncel fotoğraflar</li>
+              <li class="ok">Yorumlara düzenli cevap</li>
+              <li class="ok">Haftalık güncelleme paylaşımı</li>
+            </ul>
+          </div>
+        </div>
+        <div class="work-body"><div class="work-tag">Google Haritalar</div><h3>Güzellik Merkezi Google Haritalar Optimizasyonu</h3><p>"Güzellik merkezi Karşıyaka" araması yapan kişinin haritada karşılaştığı profilin eksiksiz hale getirilmesi.</p></div>
+      </article>
+      <article class="work">
+        <div class="work-vis report">
+          <div class="rep">
+            <div class="rep-h"><b>Aylık Rapor</b><small>Örnek veriler</small></div>
+            <div class="rep-row"><span>Reklam harcaması</span><b>— ₺</b></div>
+            <div class="rep-row"><span>Gösterim</span><b>—</b></div>
+            <div class="rep-row"><span>Tıklama</span><b>—</b></div>
+            <div class="rep-row"><span>Arama / WhatsApp</span><b>—</b></div>
+            <div class="rep-bars"><i style="height:35%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:70%"></i></div>
+            <div class="rep-note">Bu ay ne yaptık · Gelecek ay ne yapacağız</div>
+          </div>
+        </div>
+        <div class="work-body"><div class="work-tag">Raporlama</div><h3>Örnek Sade Aylık Performans Raporu</h3><p>Her ay tek sayfada: ne kadar harcandı, kaç kişi gördü, kaç kişi aradı ya da yazdı ve sonraki adımlar.</p></div>
+      </article>
     </div>
   </div>
 </section>
@@ -319,7 +390,7 @@ footer b{font-family:'Space Grotesk',sans-serif;color:var(--paper)}
     </div>
     <form id="analiz-formu">
       <label>İşletme adı<input name="isletme" type="text" required autocomplete="organization"></label>
-      <label>Sektör<input name="sektor" type="text" placeholder="Örn. spa, kafe, klinik"></label>
+      <label>Sektör<input name="sektor" type="text" placeholder="Örn. kafe, kuaför, emlak"></label>
       <label>Telefon<input name="telefon" type="tel" autocomplete="tel"></label>
       <button class="btn btn-accent" type="submit">Analiz Talebi Gönder</button>
       <p class="note">Gönder'e basınca mesajınız WhatsApp'ta hazır açılır. Bilgileriniz sitede saklanmaz; ayrıntılar <a href="kvkk.html">KVKK Aydınlatma Metni</a>'nde.</p>
@@ -330,7 +401,13 @@ footer b{font-family:'Space Grotesk',sans-serif;color:var(--paper)}
 
 <footer class="dark">
   <div class="wrap">
-    <div><b>SyntArt Studio</b> · Dijital sanat, baskı ve reklam · İzmir</div>
+    <div class="legal-id">
+      <div><b>SyntArt Studio</b> · Dijital sanat, baskı ve reklam</div>
+      <!-- TİCARİ UNVAN: resmi unvan belli olunca aşağıdaki satırın başındaki ve sonundaki yorum işaretlerini kaldırıp unvanı yazın -->
+      <!-- <div>Ticari unvan: BURAYA RESMİ TİCARİ UNVAN</div> -->
+      <!-- AÇIK ADRES: gerekirse aşağıdaki satırı güncelleyin -->
+      <div>Adres: 1819/3 Sokak No:14, Bostanlı, 35590 Karşıyaka / İzmir</div>
+    </div>
     <div>© 2026 SyntArt Studio · <a href="kvkk.html">KVKK Aydınlatma Metni</a> · <a href="gizlilik.html">Gizlilik Politikası</a></div>
   </div>
 </footer>
