@@ -1,17 +1,18 @@
 /**
- * SİTE BİLGİLERİ — elle doldurulacak tek dosya.
+ * SİTE BİLGİLERİ — sayfalar, altbilgi, teklif penceresi ve yasal metinler bu dosyadan okur.
  *
- * email          : örnek "ad@alanadi.com"
- * whatsappNumber : yalnızca rakam, başında 90. Örnek "905XXXXXXXXX" (boşluk ve + yok)
- *
- * Köşeli parantezli değer kaldığı sürece site bozuk bağlantı üretmez;
- * ziyaretçiye kopyalanabilir talep metni gösterir.
+ * whatsappNumber : yalnızca rakam, başında ülke kodu (boşluk ve + yok)
+ * phoneDisplay   : aynı numaranın ekranda görünen hâli
  */
 export const site = {
   name: "SyntArt Studio",
   owner: "Serdar Güvenç",
   url: "https://syntartstudio.com",
-  email: "[AKTİF E-POSTA — ör. syntartstudio@gmail.com veya doğrulanmış alan adı maili]",
-  whatsappNumber: "[WHATSAPP NUMARASI — 905XXXXXXXXX]",
-  locationLabel: "İzmir · Çevrim içi / Türkiye geneli & ihracat",
+  email: "info@syntartstudio.com",
+  whatsappNumber: "905013650643",
+  phoneDisplay: "+90 501 365 06 43",
+  locationLabel: {
+    tr: "İzmir · Çevrim içi / Türkiye geneli & ihracat",
+    en: "Izmir · Remote / Türkiye & International",
+  },
 };

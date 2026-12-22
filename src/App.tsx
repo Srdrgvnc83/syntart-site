@@ -36,9 +36,9 @@ export function App({ lang }: { lang: Lang }) {
         <Services t={t} onRequest={openRequest} />
         <Process t={t} />
         <Lab t={t} />
-        <Contact t={t} onRequest={openRequest} />
+        <Contact t={t} lang={lang} onRequest={openRequest} />
       </main>
-      <Footer t={t} />
+      <Footer t={t} lang={lang} />
       <RequestDialog t={t} open={open} service={service} onService={setService} onClose={() => setOpen(false)} />
     </>
   );

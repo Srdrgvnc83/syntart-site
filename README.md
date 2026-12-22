@@ -19,8 +19,7 @@ npm run build      # tip kontrolü + derleme, çıktı dist/
 ## Cloudflare Pages'e yayın
 
 ```sh
-npx wrangler login
-npx wrangler pages project create syntart-studio --production-branch main   # yalnızca ilk sefer
+npx wrangler login   # yalnızca ilk sefer
 npm run build
 npx wrangler pages deploy dist --project-name syntart-studio --branch main
 ```

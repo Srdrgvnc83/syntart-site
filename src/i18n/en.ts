@@ -8,7 +8,7 @@ export const en: Dictionary = {
       "Multilingual websites, promo videos and QR-based web tools for manufacturers and growing businesses. Fixed scope, one-off quote, full handover.",
     ogTitle: "SyntArt Studio — Modern Web, Video and QR Systems",
     ogDescription:
-      "Fixed scope, fast production, full handover. Based in İzmir, working online across Türkiye and export markets.",
+      "Fixed scope, fast production, full handover. Based in Izmir, working online across Türkiye and export markets.",
     ogImage: "/og-en.png",
     ogImageAlt: "SyntArt Studio: Digital Product, Automation and Content Studio",
   },
@@ -136,9 +136,8 @@ export const en: Dictionary = {
     cta: "Request a Review / Quote",
     email: "Email",
     whatsapp: "WhatsApp",
+    phone: "Phone",
     location: "Where we work",
-    locationValue: "İzmir · Online / across Türkiye & export markets",
-    pending: "Coming soon",
   },
   form: {
     title: "Review / quote request",
@@ -157,8 +156,7 @@ export const en: Dictionary = {
     close: "Close",
     reviewTitle: "Your message is ready, not sent yet",
     reviewText: "Check it, then send it yourself through one of the channels below.",
-    reviewTextCopy: "A direct sending channel is not open yet. You can copy the request text and keep it.",
-    sendWhatsapp: "Open in WhatsApp",
+    sendWhatsapp: "Send via WhatsApp",
     sendEmail: "Open Email Draft",
     copy: "Copy Text",
     copied: "Copied",
@@ -168,9 +166,8 @@ export const en: Dictionary = {
     greeting: "Hello, I would like an initial review / quote from SyntArt Studio.",
   },
   footer: {
-    location: "İzmir · Online / across Türkiye",
     legalNav: "Legal pages",
-    kvkk: "Data Protection Notice (Turkish)",
-    privacy: "Privacy Policy (Turkish)",
+    kvkk: "Data Protection Notice (KVKK)",
+    privacy: "Privacy Policy",
   },
 };

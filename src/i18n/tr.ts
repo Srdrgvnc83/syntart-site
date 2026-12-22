@@ -1,5 +1,3 @@
-import { site } from "../config/site";
-
 export const tr = {
   meta: {
     locale: "tr_TR",
@@ -136,9 +134,8 @@ export const tr = {
     cta: "Ön Gözlem / Teklif İste",
     email: "E-posta",
     whatsapp: "WhatsApp",
+    phone: "Telefon",
     location: "Çalışma alanı",
-    locationValue: site.locationLabel,
-    pending: "Yakında eklenecek",
   },
   form: {
     title: "Ön gözlem / teklif talebi",
@@ -157,8 +154,7 @@ export const tr = {
     close: "Kapat",
     reviewTitle: "Mesajınız hazır, henüz gönderilmedi",
     reviewText: "Kontrol edin, sonra aşağıdaki kanallardan biriyle kendiniz gönderin.",
-    reviewTextCopy: "Doğrudan gönderim kanalı henüz açık değil. Talep metnini kopyalayıp saklayabilirsiniz.",
-    sendWhatsapp: "WhatsApp'ta Aç",
+    sendWhatsapp: "WhatsApp ile Gönder",
     sendEmail: "E-posta Taslağı Aç",
     copy: "Metni Kopyala",
     copied: "Kopyalandı",
@@ -168,7 +164,6 @@ export const tr = {
     greeting: "Merhaba, SyntArt Studio'dan ön gözlem / teklif istiyorum.",
   },
   footer: {
-    location: "İzmir · Çevrim içi / Türkiye geneli",
     legalNav: "Yasal sayfalar",
     kvkk: "KVKK Aydınlatma Metni",
     privacy: "Gizlilik Politikası",

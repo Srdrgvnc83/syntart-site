@@ -19,3 +19,5 @@ ul{padding-left:22px} li{margin:6px 0}
 .alt{margin-top:40px;padding-top:20px;border-top:1px solid var(--line)}
 footer{background:var(--ink);color:var(--mist);padding:24px 0;font-size:14px;line-height:2.2}
 footer a{color:var(--paper)}
+article{margin-top:64px;padding-top:48px;border-top:2px solid var(--ink)}
+.dil{margin:0}.dil a{display:inline-flex;align-items:center;min-height:44px}

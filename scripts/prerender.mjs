@@ -1,6 +1,6 @@
 // Derleme sonrası: TR ve EN sayfalarını hazır HTML olarak yazar, yasal sayfalardaki iletişim alanlarını doldurur.
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
-import { legalTokens, missing, pages } from "../.ssr/entry-server.js";
+import { legalTokens, pages } from "../.ssr/entry-server.js";
 
 const dist = new URL("../dist/", import.meta.url);
 const legal = new URL("../legal/", import.meta.url);
@@ -29,6 +29,3 @@ for (const file of await readdir(legal)) {
 await rm(new URL("../.ssr/", import.meta.url), { recursive: true });
 
 console.log(`Hazır: ${pages.map((p) => p.path).join(", ")} ve yasal sayfalar`);
-if (missing.length) {
-  console.warn(`\nUYARI: src/config/site.ts içinde doldurulmamış alan var: ${missing.join(", ")}\n`);
-}

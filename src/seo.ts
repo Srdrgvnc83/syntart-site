@@ -1,6 +1,5 @@
 import { site } from "./config/site";
 import { dictionaries, langPath, type Lang } from "./i18n";
-import { email, whatsapp } from "./lib/contact";
 
 const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -26,8 +25,8 @@ export function renderHead(lang: Lang): string {
       "@type": "Offer",
       itemOffered: { "@type": "Service", name: s.title, description: s.text },
     })),
-    ...(email && { email }),
-    ...(whatsapp && { telephone: `+${whatsapp}` }),
+    email: site.email,
+    telephone: `+${site.whatsappNumber}`,
     sameAs: ["https://www.instagram.com/syntartstudio"],
   };
 
@@ -36,7 +35,7 @@ export function renderHead(lang: Lang): string {
     "og:site_name": site.name,
     "og:locale": meta.locale,
     "og:locale:alternate": dictionaries[other].meta.locale,
-    "og:url": abs(langPath[lang]),
+    "og:url": lang === "tr" ? site.url : abs(langPath[lang]),
     "og:title": meta.ogTitle,
     "og:description": meta.ogDescription,
     "og:image": abs(meta.ogImage),

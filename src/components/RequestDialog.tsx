@@ -110,22 +110,18 @@ export function RequestDialog({ t, open, service, onService, onClose }: Props) {
 
         {review ? (
           <div className="mt-2">
-            <p className="text-slate">{wa || mail ? f.reviewText : f.reviewTextCopy}</p>
+            <p className="text-slate">{f.reviewText}</p>
             <p className="mt-5 max-h-72 overflow-y-auto rounded-md border border-line bg-paper p-4 leading-relaxed break-words whitespace-pre-wrap select-all">
               {message}
             </p>
             <div className="mt-5 grid gap-3">
-              {wa && (
-                <a href={wa} target="_blank" rel="noopener noreferrer" className="btn-copper">
-                  {f.sendWhatsapp}
-                </a>
-              )}
-              {mail && (
-                <a href={mail} className={wa ? "btn-outline" : "btn-copper"}>
-                  {f.sendEmail}
-                </a>
-              )}
-              <button type="button" onClick={copy} className={wa || mail ? "btn-outline" : "btn-copper"}>
+              <a href={wa} target="_blank" rel="noopener noreferrer" className="btn-copper">
+                {f.sendWhatsapp}
+              </a>
+              <a href={mail} className="btn-outline">
+                {f.sendEmail}
+              </a>
+              <button type="button" onClick={copy} className="btn text-slate hover:text-ink">
                 {copyLabel}
               </button>
               <p role="status" className="text-sm text-slate empty:hidden">
