@@ -22,7 +22,7 @@ export const en: Dictionary = {
   },
   nav: {
     services: "Services",
-    process: "How We Work",
+    process: "How I Work",
     lab: "Capabilities & R&D",
     contact: "Contact",
     cta: "Request a Quote / Review",
@@ -30,9 +30,9 @@ export const en: Dictionary = {
   hero: {
     eyebrow: "DIGITAL PRODUCT · AUTOMATION · CONTENT",
     title: "Modern Web, Video and QR Systems for Manufacturers and Growing Businesses",
-    text: "No monthly agency burden, no needless complexity. Fixed scope, fast production, full handover. We work online across Türkiye and export markets.",
+    text: "No monthly agency burden, no needless complexity. Fixed scope, fast production, full handover. I work online across Türkiye and export markets.",
     primary: "Request an Initial Review",
-    secondary: "How We Work",
+    secondary: "How I Work",
     diagramTitle: "Digital Showcase Architecture",
     diagramLayers: ["Multilingual Web", "QR Card", "Light Web Tool"],
   },
@@ -41,7 +41,7 @@ export const en: Dictionary = {
     items: [
       {
         title: "Concrete Observations First",
-        text: "Instead of a dry sales deck, we prepare notes specific to the gaps in your current digital presence.",
+        text: "Instead of a dry sales deck, I prepare notes specific to the gaps in your current digital presence.",
       },
       {
         title: "Zero Server Burden",
@@ -49,7 +49,7 @@ export const en: Dictionary = {
       },
       {
         title: "One Contact, Fast Output",
-        text: "You talk directly to the person building it. No long agency hierarchy, just clear delivery dates.",
+        text: "I do all the work myself, from design to launch, so you talk to me from start to finish. No long agency hierarchy, just clear delivery dates.",
       },
     ],
   },
@@ -94,12 +94,12 @@ export const en: Dictionary = {
     },
   },
   process: {
-    title: "Our process",
+    title: "My process",
     text: "Four steps. You know in advance what you will have in hand at the end of each one.",
     steps: [
       {
         title: "Digital Review & Sector Analysis",
-        text: "We examine your current site, languages and content, and share the gaps we find.",
+        text: "I examine your current site, languages and content, and share the gaps I find.",
       },
       {
         title: "Scope, Timeline and Fixed Quote",
@@ -111,17 +111,17 @@ export const en: Dictionary = {
       },
       {
         title: "Delivery, Launch & Handover",
-        text: "We launch it, then hand over the source files and account access to you.",
+        text: "I launch it, then hand over the source files and account access to you.",
       },
     ],
   },
   lab: {
     title: "Capabilities & R&D lab",
-    text: "Capabilities we have tried in our own products and templates, ready to use in projects.",
+    text: "Capabilities I have tried in my own products and templates, ready to use in projects.",
     garden: {
       tag: "Live R&D Product",
       title: "Anı Bahçesi (Memory Garden)",
-      text: "Our own product, built end to end: Cloudflare infrastructure, QR-coded share card generation and a gallery with an approval panel.",
+      text: "My own product, built end to end: Cloudflare infrastructure, QR-coded share card generation and a gallery with an approval panel.",
       link: "ani-bahcesi.pages.dev",
     },
     blueprint: {
@@ -132,12 +132,12 @@ export const en: Dictionary = {
   },
   contact: {
     title: "Let's look at your digital showcase together",
-    text: "Leave a short note. We share our observations first, then a transparent, one-off quote based on scope.",
+    text: "Leave a short note. I share my observations first, then a transparent, one-off quote based on scope.",
     cta: "Request a Review / Quote",
     email: "Email",
     whatsapp: "WhatsApp",
     phone: "Phone",
-    location: "Where we work",
+    location: "Where I work",
   },
   form: {
     title: "Review / quote request",
@@ -151,7 +151,7 @@ export const en: Dictionary = {
     notePlaceholder: "Your product, target market or the job you have in mind",
     contact: "Phone or email",
     errorName: "Enter your name or company name.",
-    errorContact: "Enter a valid phone number or email so we can reply.",
+    errorContact: "Enter a valid phone number or email so I can reply.",
     submit: "Prepare Message",
     close: "Close",
     reviewTitle: "Your message is ready, not sent yet",
