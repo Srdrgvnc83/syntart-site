@@ -21,7 +21,7 @@ export const tr = {
   nav: {
     services: "Hizmetler",
     process: "Nasıl Çalışıyorum",
-    lab: "Yetenek & Ar-Ge",
+    lab: "Ar-Ge & Ürünler",
     contact: "İletişim",
     cta: "Teklif / Gözlem İste",
   },
@@ -114,18 +114,27 @@ export const tr = {
     ],
   },
   lab: {
-    title: "Yetenek & Ar-\u2060Ge laboratuvarı",
-    text: "Kendi ürünlerimde ve şablonlarımda denediğim, projelerde kullanmaya hazır yetenekler.",
-    garden: {
-      tag: "Canlı Ar-Ge Ürünü",
-      title: "Anı Bahçesi",
-      text: "Cloudflare altyapısı, QR kodlu paylaşım kartı üretimi ve onay panelli galeri mimarisini uçtan uca geliştirdiğim kendi ürünüm.",
-      link: "ani-bahcesi.pages.dev",
+    title: "Ar-\u2060Ge & Canlı Ürünler",
+    text: "Geliştirdiğim çalışan ürünler ve projelerde kullanmaya hazır altyapılar.",
+    menu: {
+      tags: ["Canlı Demo", "Sıfır Aylık Maliyet", "Cloudflare D1"],
+      title: "QR Menü & Uygulamasız Dijital Sadakat Kartı (PWA)",
+      text: "Kafeler ve yerel işletmeler için uygulama indirme zorunluluğu ve aylık sunucu kirası olmayan QR menü ve damga biriktirme cüzdanı. Sunucu taraflı PIN doğrulaması, kaba kuvvet koruması ve kart kurtarma kodu özelliklerine sahiptir.",
+      button: "Canlı Demoyu Dene",
     },
-    blueprint: {
-      tag: "Teknik Yetenek · Konsept",
-      title: "Çok Dilli (RTL) & Blueprint Endüstriyel Şablon Mimarisi",
-      text: "İhracat yapan üreticiler için 5 dilli, Arapça RTL destekli, teknik çizim odaklı ve Google'a kapalı önizleme akışı.",
+    garden: {
+      tags: ["Canlı Ürün", "Cloudflare D1 & R2", "B2B2C"],
+      title: "Anı Bahçesi — QR Kodlu Dijital Anma Platformu",
+      text: "Evcil hayvanlar ve veteriner klinikleri için fiziksel QR künyelerle eşleşen, moderasyon/onay panelli, dijital mum yakma ve PNG anı kartı üretme özellikli sıfır maliyetli bulut anma platformu.",
+      button: "Ürünü İncele",
+    },
+    web: {
+      tags: ["B2B Çözüm", "TR, EN, DE, RU, AR", "Statik Mimari"],
+      title: "Çok Dilli Kurumsal Web & İhracat Vitrini (5 Dil + RTL)",
+      text: "Üreticiler ve ihracatçı firmalar için sunucu bakım maliyeti olmayan, yüksek hızlı, sağdan sola (RTL) Arapça destekli ve sabit kapsamlı kurumsal web altyapısı.",
+      demo: "5 dilli örnek tasarım",
+      button: "Detaylar İçin İletişim",
+      message: "Merhaba, çok dilli kurumsal web ve ihracat vitrini hakkında bilgi almak istiyorum.",
     },
   },
   contact: {

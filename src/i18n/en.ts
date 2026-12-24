@@ -23,7 +23,7 @@ export const en: Dictionary = {
   nav: {
     services: "Services",
     process: "How I Work",
-    lab: "Capabilities & R&D",
+    lab: "R&D & Products",
     contact: "Contact",
     cta: "Request a Quote / Review",
   },
@@ -116,18 +116,27 @@ export const en: Dictionary = {
     ],
   },
   lab: {
-    title: "Capabilities & R&D lab",
-    text: "Capabilities I have tried in my own products and templates, ready to use in projects.",
-    garden: {
-      tag: "Live R&D Product",
-      title: "Anı Bahçesi (Memory Garden)",
-      text: "My own product, built end to end: Cloudflare infrastructure, QR-coded share card generation and a gallery with an approval panel.",
-      link: "ani-bahcesi.pages.dev",
+    title: "R&D & Live Products",
+    text: "Working products I have built, and foundations ready to use in projects.",
+    menu: {
+      tags: ["Live Demo", "Zero Monthly Cost", "Cloudflare D1"],
+      title: "QR Menu & App-\u2060Free Digital Loyalty Card (PWA)",
+      text: "A QR menu and stamp-collecting wallet for cafés and local businesses, with no app to download and no monthly server rent. Includes server-side PIN verification, brute-force protection and a card recovery code.",
+      button: "Try the Live Demo",
     },
-    blueprint: {
-      tag: "Technical Capability · Concept",
-      title: "Multilingual (RTL) & Blueprint Industrial Template Architecture",
-      text: "For exporting manufacturers: a five-language flow with Arabic RTL support, a technical-drawing focus and previews hidden from Google.",
+    garden: {
+      tags: ["Live Product", "Cloudflare D1 & R2", "B2B2C"],
+      title: "Anı Bahçesi (Memory Garden) — QR-Coded Digital Memorial Platform",
+      text: "A zero-cost cloud memorial platform for pets and veterinary clinics. It pairs with physical QR tags and offers a moderation/approval panel, digital candle lighting and PNG memory cards.",
+      button: "View the Product",
+    },
+    web: {
+      tags: ["B2B Solution", "TR, EN, DE, RU, AR", "Static Architecture"],
+      title: "Multilingual Corporate Web & Export Showcase (5 Languages + RTL)",
+      text: "A fast, fixed-scope corporate web foundation for manufacturers and exporters, with no server maintenance cost and right-to-left (RTL) Arabic support.",
+      demo: "Five-language demo",
+      button: "Contact Me for Details",
+      message: "Hello, I would like to know more about the multilingual corporate web and export showcase.",
     },
   },
   contact: {

@@ -26,7 +26,6 @@ npx wrangler pages deploy dist --project-name syntart-studio --branch main
 
 ## Şu anki yayın düzeni
 
-- `main`: syntartstudio.com'da görünen derlenmiş dosyalar (GitHub Pages, geçici). Elle düzenlenmez.
-- `claude/project-thread-t07n6p`: kaynak kod. `dist/` içeriği `main`'e kopyalanarak yayınlanır.
-
-Alan adı Cloudflare'e geçmeden kaynak kod `main` ile birleştirilirse canlı site boş görünür.
+- syntartstudio.com, Cloudflare Pages'teki `syntart-studio` projesinden yayınlanır. Proje git'e bağlı değildir: `git push` canlı siteyi değiştirmez, `dist/` ayrıca yüklenir.
+- Güncel kaynak kod: `claude/project-thread-11k8l5` dalı (`claude/project-thread-t07n6p` dalının devamı).
+- `main`: eski GitHub Pages'in derlenmiş dosyaları. GitHub Pages kapatılmadan kaynak kodla birleştirilmemeli.

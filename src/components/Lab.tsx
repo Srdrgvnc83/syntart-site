@@ -1,4 +1,38 @@
 import type { Dictionary } from "../i18n";
+import { whatsappUrl } from "../lib/contact";
+
+/* Telefonda QR menü ve damga kartı */
+function MenuArt() {
+  return (
+    <svg viewBox="0 0 320 116" className="block w-full" aria-hidden="true">
+      <rect width="320" height="116" fill="#11161C" />
+      <path d="M160 0v116" stroke="#E3E7EC" strokeOpacity="0.5" strokeDasharray="4 5" />
+      <g fill="none" stroke="#E3E7EC" strokeWidth="1.5">
+        <path d="M50 16h56M50 12v8M106 12v8M186 16h112M186 12v8M298 12v8" strokeWidth="1" strokeOpacity="0.5" />
+        {/* telefonda menü */}
+        <rect x="50" y="26" width="56" height="76" rx="5" />
+        <path d="M58 47h22M58 60h26M58 73h20M58 86h24M92 47h6M92 60h6M92 73h6M92 86h6" />
+        <path d="M58 36h40" stroke="#C86432" strokeWidth="4" />
+        {/* damga kartı */}
+        <rect x="186" y="26" width="112" height="76" />
+        <path d="M194 38h44" />
+        <circle cx="206" cy="60" r="8" />
+        <circle cx="230" cy="60" r="8" />
+        <circle cx="254" cy="60" r="8" />
+        <circle cx="278" cy="60" r="8" />
+        <circle cx="206" cy="84" r="8" />
+        <circle cx="230" cy="84" r="8" />
+        <circle cx="254" cy="84" r="8" />
+        <circle cx="278" cy="84" r="8" />
+      </g>
+      <g fill="#C86432">
+        <circle cx="206" cy="60" r="5" />
+        <circle cx="230" cy="60" r="5" />
+        <circle cx="254" cy="60" r="5" />
+      </g>
+    </svg>
+  );
+}
 
 /* QR kart ve galeri çerçevesi; alttaki şablon çizimiyle aynı çizgi dili */
 function GardenArt() {
@@ -50,43 +84,68 @@ function BlueprintArt() {
   );
 }
 
+function NewTab({ t }: { t: Dictionary }) {
+  return (
+    <>
+      <svg viewBox="0 0 16 16" className="ml-2 size-4 shrink-0" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+        <path d="M5 3h8v8M13 3L3 13" />
+      </svg>
+      <span className="sr-only"> ({t.a11y.newTab})</span>
+    </>
+  );
+}
+
 export function Lab({ t }: { t: Dictionary }) {
-  const { garden, blueprint } = t.lab;
-  const card = "flex flex-col overflow-hidden rounded-lg border border-line bg-white";
+  const { menu, garden, web } = t.lab;
+  const projects = [
+    { ...menu, Art: MenuArt, href: "https://syntart-qr-menu.pages.dev/menu/", demo: null },
+    { ...garden, Art: GardenArt, href: "https://ani-bahcesi.pages.dev", demo: null },
+    {
+      ...web,
+      Art: BlueprintArt,
+      href: whatsappUrl(web.message),
+      demo: { href: "https://dora.syntartstudio.com", label: web.demo },
+    },
+  ];
   return (
     <section id="ar-ge" className="border-t border-line py-16 sm:py-24">
       <div className="wrap">
         <h2 className="section-title">{t.lab.title}</h2>
         <p className="mt-4 max-w-2xl text-lg text-slate">{t.lab.text}</p>
-        <div className="mt-10 grid gap-5 lg:grid-cols-2">
-          <article className={card}>
-            <GardenArt />
-            <div className="flex grow flex-col items-start p-6 sm:p-8">
-              <p className="tag text-slate">{garden.tag}</p>
-              <h3 className="mt-3 text-xl leading-snug font-bold">{garden.title}</h3>
-              <p className="mt-3 leading-relaxed text-slate">{garden.text}</p>
-              <a
-                href="https://ani-bahcesi.pages.dev"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 inline-flex min-h-11 items-center gap-2 font-semibold underline decoration-copper decoration-2 underline-offset-4 hover:decoration-ink"
-              >
-                {garden.link}
-                <svg viewBox="0 0 16 16" className="size-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-                  <path d="M5 3h8v8M13 3L3 13" />
-                </svg>
-                <span className="sr-only">({t.a11y.newTab})</span>
-              </a>
-            </div>
-          </article>
-          <article className={card}>
-            <BlueprintArt />
-            <div className="p-6 sm:p-8">
-              <p className="tag text-slate">{blueprint.tag}</p>
-              <h3 className="mt-3 text-xl leading-snug font-bold">{blueprint.title}</h3>
-              <p className="mt-3 leading-relaxed text-slate">{blueprint.text}</p>
-            </div>
-          </article>
+        <div className="mt-10 grid gap-5 lg:grid-cols-3">
+          {projects.map(({ Art, ...item }) => (
+            <article key={item.title} className="flex flex-col overflow-hidden rounded-lg border border-line bg-white">
+              <Art />
+              <div className="flex grow flex-col items-start p-6 sm:p-7">
+                <ul className="flex flex-wrap gap-2">
+                  {item.tags.map((tag) => (
+                    <li key={tag} className="tag rounded-md border border-line px-2 py-1 text-slate">
+                      {tag}
+                    </li>
+                  ))}
+                </ul>
+                <h3 className="mt-4 text-xl leading-snug font-bold">{item.title}</h3>
+                <p className="mt-3 mb-6 leading-relaxed text-slate">{item.text}</p>
+                <div className="mt-auto flex w-full flex-col items-start gap-2">
+                  {item.demo && (
+                    <a
+                      href={item.demo.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-11 items-center font-semibold underline decoration-copper decoration-2 underline-offset-4 hover:decoration-ink"
+                    >
+                      {item.demo.label}
+                      <NewTab t={t} />
+                    </a>
+                  )}
+                  <a href={item.href} target="_blank" rel="noopener noreferrer" className="btn-outline w-full">
+                    {item.button}
+                    <NewTab t={t} />
+                  </a>
+                </div>
+              </div>
+            </article>
+          ))}
         </div>
       </div>
     </section>
