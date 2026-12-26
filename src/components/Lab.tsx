@@ -122,7 +122,7 @@ export function Lab({ t }: { t: Dictionary }) {
   const { menu, cafe, garden, web } = t.lab;
   const projects = [
     { ...menu, Art: MenuArt, href: "https://syntart-qr-menu.pages.dev/menu/", demo: null },
-    { ...cafe, Art: CafeArt, href: "/papyon-demo", demo: null },
+    { ...cafe, Art: CafeArt, href: "https://papyon-bostanli.pages.dev/", demo: null },
     { ...garden, Art: GardenArt, href: "https://ani-bahcesi.pages.dev", demo: null },
     {
       ...web,
