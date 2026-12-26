@@ -17,8 +17,7 @@ export const site = {
   },
   /** Ürün kartlarının canlı adresleri. null ise kartın düğmesi WhatsApp'a gider. */
   liveUrls: {
-    // papyon.syntartstudio.xyz açıldığında buraya yazılacak; düğme "Canlı Demoyu İncele" olur.
-    qr: null,
+    qr: "https://papyon.syntartstudio.xyz",
     memory: "https://ani-bahcesi.pages.dev",
     web: null,
     ads: null,
