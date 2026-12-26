@@ -42,15 +42,14 @@ function LangSwitch({ t, lang }: { t: Dictionary; lang: Lang }) {
 export function Header({ t, lang, onRequest }: { t: Dictionary; lang: Lang; onRequest: OpenRequest }) {
   const [open, setOpen] = useState(false);
   const links = [
-    ["#hizmetler", t.nav.services],
+    ["#urunler", t.nav.products],
     ["#surec", t.nav.process],
-    ["#ar-ge", t.nav.lab],
     ["#iletisim", t.nav.contact],
   ] as const;
 
   return (
     <header
-      className="sticky top-0 z-40 border-b border-ink-line bg-ink text-paper"
+      className="sticky top-0 z-40 border-b border-line bg-ink text-paper"
       onKeyDown={(e) => e.key === "Escape" && setOpen(false)}
     >
       <div className="wrap flex h-16 items-center justify-between gap-4 lg:h-18">
@@ -78,7 +77,7 @@ export function Header({ t, lang, onRequest }: { t: Dictionary; lang: Lang; onRe
           <button
             type="button"
             onClick={() => onRequest()}
-            className="btn-copper hidden min-h-11 px-4 py-2 text-[0.9375rem] whitespace-nowrap sm:inline-flex"
+            className="btn-outline hidden min-h-11 px-4 py-2 text-[0.9375rem] whitespace-nowrap sm:inline-flex"
           >
             {t.nav.cta}
           </button>
@@ -97,7 +96,7 @@ export function Header({ t, lang, onRequest }: { t: Dictionary; lang: Lang; onRe
         </div>
       </div>
 
-      <nav id="mobil-menu" aria-label={t.a11y.mainNav} hidden={!open} className="border-t border-ink-line lg:hidden">
+      <nav id="mobil-menu" aria-label={t.a11y.mainNav} hidden={!open} className="border-t border-line lg:hidden">
         <ul className="wrap py-3">
           {links.map(([href, label]) => (
             <li key={href}>
@@ -113,7 +112,7 @@ export function Header({ t, lang, onRequest }: { t: Dictionary; lang: Lang; onRe
                 setOpen(false);
                 onRequest();
               }}
-              className="btn-copper w-full"
+              className="btn-outline w-full"
             >
               {t.nav.cta}
             </button>

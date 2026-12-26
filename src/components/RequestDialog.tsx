@@ -1,12 +1,10 @@
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
-import { serviceIds, type Dictionary, type ServiceId } from "../i18n";
+import { productIds, type Dictionary, type ProductId } from "../i18n";
 import { mailUrl, whatsappUrl } from "../lib/contact";
 
 type Props = {
   t: Dictionary;
   open: boolean;
-  service: ServiceId | "";
-  onService: (service: ServiceId | "") => void;
   onClose: () => void;
 };
 
@@ -14,10 +12,11 @@ const isReachable = (value: string) =>
   /^\S+@\S+\.\S+$/.test(value.trim()) ||
   (/^[+\d\s()./-]+$/.test(value.trim()) && value.replace(/\D/g, "").length >= 10);
 
-export function RequestDialog({ t, open, service, onService, onClose }: Props) {
+export function RequestDialog({ t, open, onClose }: Props) {
   const f = t.form;
   const dialog = useRef<HTMLDialogElement>(null);
   const heading = useRef<HTMLHeadingElement>(null);
+  const [product, setProduct] = useState<ProductId | "">("");
   const [values, setValues] = useState({ name: "", website: "", note: "", contact: "" });
   const [errors, setErrors] = useState<{ name?: string; contact?: string }>({});
   const [review, setReview] = useState(false);
@@ -46,7 +45,7 @@ export function RequestDialog({ t, open, service, onService, onClose }: Props) {
     f.greeting,
     "",
     `${f.name}: ${values.name.trim()}`,
-    `${f.service}: ${service ? t.services.items[service].title : f.serviceOther}`,
+    `${f.service}: ${product ? t.products.items[product].title : f.serviceOther}`,
     values.website.trim() && `${f.website}: ${values.website.trim()}`,
     values.note.trim() && `${f.note}: ${values.note.trim()}`,
     `${f.contact}: ${values.contact.trim()}`,
@@ -89,7 +88,7 @@ export function RequestDialog({ t, open, service, onService, onClose }: Props) {
       aria-labelledby="talep-baslik"
       onClose={onClose}
       onMouseDown={(e) => e.target === e.currentTarget && onClose()}
-      className="m-auto max-h-[calc(100dvh-1.5rem)] w-[calc(100%-1.5rem)] max-w-xl overflow-y-auto overscroll-contain rounded-lg bg-white text-ink backdrop:bg-ink/75"
+      className="m-auto max-h-[calc(100dvh-1.5rem)] w-[calc(100%-1.5rem)] max-w-xl overflow-y-auto overscroll-contain rounded-lg border border-line bg-card text-paper backdrop:bg-black/75"
     >
       <div className="p-5 sm:p-8">
         <div className="flex items-start justify-between gap-4">
@@ -100,7 +99,7 @@ export function RequestDialog({ t, open, service, onService, onClose }: Props) {
             type="button"
             onClick={onClose}
             aria-label={f.close}
-            className="-mt-1 -mr-2 flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-md hover:bg-paper"
+            className="-mt-1 -mr-2 flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-md hover:bg-ink"
           >
             <svg viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
               <path d="M5 5l14 14M19 5L5 19" />
@@ -110,8 +109,8 @@ export function RequestDialog({ t, open, service, onService, onClose }: Props) {
 
         {review ? (
           <div className="mt-2">
-            <p className="text-slate">{f.reviewText}</p>
-            <p className="mt-5 max-h-72 overflow-y-auto rounded-md border border-line bg-paper p-4 leading-relaxed break-words whitespace-pre-wrap select-all">
+            <p className="text-mist">{f.reviewText}</p>
+            <p className="mt-5 max-h-72 overflow-y-auto rounded-md border border-line bg-ink p-4 leading-relaxed break-words whitespace-pre-wrap select-all">
               {message}
             </p>
             <div className="mt-5 grid gap-3">
@@ -121,20 +120,20 @@ export function RequestDialog({ t, open, service, onService, onClose }: Props) {
               <a href={mail} className="btn-outline">
                 {f.sendEmail}
               </a>
-              <button type="button" onClick={copy} className="btn text-slate hover:text-ink">
+              <button type="button" onClick={copy} className="btn text-mist hover:text-paper">
                 {copyLabel}
               </button>
-              <p role="status" className="text-sm text-slate empty:hidden">
+              <p role="status" className="text-sm text-mist empty:hidden">
                 {copyState === "failed" ? f.copyFailed : ""}
               </p>
-              <button type="button" onClick={() => setReview(false)} className="btn text-slate hover:text-ink">
+              <button type="button" onClick={() => setReview(false)} className="btn text-mist hover:text-paper">
                 {f.edit}
               </button>
             </div>
           </div>
         ) : (
           <form noValidate onSubmit={submit} className="mt-2">
-            <p className="text-slate">{f.intro}</p>
+            <p className="text-mist">{f.intro}</p>
             <div className="mt-6 grid gap-5">
               <Field label={f.name} error={errors.name} errorId="hata-ad">
                 <input
@@ -151,14 +150,14 @@ export function RequestDialog({ t, open, service, onService, onClose }: Props) {
               <Field label={f.service}>
                 <select
                   name="service"
-                  value={service}
-                  onChange={(e) => onService(e.target.value as ServiceId | "")}
+                  value={product}
+                  onChange={(e) => setProduct(e.target.value as ProductId | "")}
                   className="field"
                 >
                   <option value="">{f.serviceOther}</option>
-                  {serviceIds.map((id) => (
+                  {productIds.map((id) => (
                     <option key={id} value={id}>
-                      {t.services.items[id].short}
+                      {t.products.items[id].title}
                     </option>
                   ))}
                 </select>
@@ -213,11 +212,11 @@ function Field(props: { label: string; hint?: string; error?: string; errorId?: 
     <div>
       <label className="block font-semibold">
         {props.label}
-        {props.hint && <span className="font-normal text-slate"> ({props.hint})</span>}
+        {props.hint && <span className="font-normal text-mist"> ({props.hint})</span>}
         {props.children}
       </label>
       {props.error && (
-        <p id={props.errorId} className="mt-1.5 text-sm font-medium text-[#b3261e]">
+        <p id={props.errorId} className="mt-1.5 text-sm font-medium text-error">
           {props.error}
         </p>
       )}

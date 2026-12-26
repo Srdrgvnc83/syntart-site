@@ -8,8 +8,8 @@ const DEPTH = 14;
 const centers = [98, 232, 366];
 
 const COPPER = "#C86432";
-const LINE = "#7E8B99";
-const PAPER = "#F6F7F8";
+const LINE = "#85858F";
+const PAPER = "#F5F5F6";
 
 const QR = [
   "111111101011101111111",
@@ -41,8 +41,8 @@ function Plate({ cy, highlight, children }: { cy: number; highlight?: boolean; c
   const bottom = cy + HALF_H;
   return (
     <g>
-      <path d={`M${left} ${cy}L${CX} ${bottom}V${bottom + DEPTH}L${left} ${cy + DEPTH}Z`} fill={highlight ? "#9A4B24" : "#28313C"} />
-      <path d={`M${right} ${cy}L${CX} ${bottom}V${bottom + DEPTH}L${right} ${cy + DEPTH}Z`} fill={highlight ? "#7D3B1B" : "#1F2730"} />
+      <path d={`M${left} ${cy}L${CX} ${bottom}V${bottom + DEPTH}L${left} ${cy + DEPTH}Z`} fill={highlight ? "#9A4B24" : "#26262C"} />
+      <path d={`M${right} ${cy}L${CX} ${bottom}V${bottom + DEPTH}L${right} ${cy + DEPTH}Z`} fill={highlight ? "#7D3B1B" : "#1C1C21"} />
       <g transform={`matrix(${HALF_W / 200} ${HALF_H / 200} ${-HALF_W / 200} ${HALF_H / 200} ${CX} ${cy - HALF_H})`}>
         {children}
       </g>
@@ -53,7 +53,7 @@ function Plate({ cy, highlight, children }: { cy: number; highlight?: boolean; c
 export function ArchitectureDiagram({ title, layers }: { title: string; layers: string[] }) {
   return (
     <figure className="mx-auto w-full max-w-xl">
-      <figcaption className="tag mb-3 border-b border-ink-line pb-3 text-mist">{title}</figcaption>
+      <figcaption className="tag mb-3 border-b border-line pb-3 text-mist">{title}</figcaption>
       <svg viewBox="0 0 566 468" className="block w-full" role="img" aria-label={`${title}: ${layers.join(", ")}`}>
         {/* katmanları bağlayan dikey akslar */}
         <g stroke={LINE} strokeWidth="1.5" strokeDasharray="3 6">
@@ -63,14 +63,14 @@ export function ArchitectureDiagram({ title, layers }: { title: string; layers: 
 
         {/* 03 hafif web aracı */}
         <Plate cy={centers[2]}>
-          <rect width="200" height="200" fill="#36424F" />
-          <rect x="18" y="18" width="164" height="34" fill="#28313C" />
+          <rect width="200" height="200" fill="#3A3A42" />
+          <rect x="18" y="18" width="164" height="34" fill="#26262C" />
           <rect x="28" y="30" width="70" height="10" fill={PAPER} />
           {[66, 98, 130].map((y, i) => (
             <g key={y}>
-              <rect x="18" y={y} width="164" height="24" fill="#28313C" />
+              <rect x="18" y={y} width="164" height="24" fill="#26262C" />
               <rect x="26" y={y + 6} width="12" height="12" fill={i < 2 ? COPPER : "none"} stroke={COPPER} strokeWidth="2" />
-              <rect x="50" y={y + 9} width={[92, 68, 106][i]} height="6" fill="#AEB8C3" />
+              <rect x="50" y={y + 9} width={[92, 68, 106][i]} height="6" fill="#B6B6BE" />
             </g>
           ))}
           <rect x="18" y="164" width="164" height="20" fill={COPPER} />
@@ -81,7 +81,7 @@ export function ArchitectureDiagram({ title, layers }: { title: string; layers: 
           <rect width="200" height="200" fill={COPPER} />
           <rect x="22" y="22" width="156" height="156" fill={PAPER} />
           <path
-            fill="#11161C"
+            fill="#0E0E10"
             d={QR.flatMap((row, y) =>
               [...row].map((cell, x) => (cell === "1" ? `M${37 + x * 6} ${37 + y * 6}h6v6h-6z` : "")),
             ).join("")}
@@ -91,26 +91,26 @@ export function ArchitectureDiagram({ title, layers }: { title: string; layers: 
         {/* 01 çok dilli web */}
         <Plate cy={centers[0]}>
           <rect width="200" height="200" fill={PAPER} />
-          <rect width="200" height="22" fill="#D5DBE2" />
-          <circle cx="13" cy="11" r="4" fill="#7E8B99" />
-          <circle cx="27" cy="11" r="4" fill="#7E8B99" />
+          <rect width="200" height="22" fill="#DADADE" />
+          <circle cx="13" cy="11" r="4" fill="#85858F" />
+          <circle cx="27" cy="11" r="4" fill="#85858F" />
           <rect x="42" y="6" width="146" height="10" fill="#FFFFFF" />
           <g fontFamily="IBM Plex Mono, monospace" fontSize="15" fontWeight="500" textAnchor="middle">
             {["TR", "EN", "DE", "AR", "RU"].map((code, i) => (
               <g key={code}>
-                <rect x={12 + i * 36} y="34" width="32" height="24" fill={i === 0 ? COPPER : "#E3E7EC"} />
-                <text x={28 + i * 36} y="51" fill="#11161C">
+                <rect x={12 + i * 36} y="34" width="32" height="24" fill={i === 0 ? COPPER : "#E6E6EA"} />
+                <text x={28 + i * 36} y="51" fill="#0E0E10">
                   {code}
                 </text>
               </g>
             ))}
           </g>
-          <rect x="12" y="72" width="104" height="14" fill="#11161C" />
-          <rect x="12" y="94" width="84" height="7" fill="#AEB8C3" />
-          <rect x="12" y="107" width="92" height="7" fill="#AEB8C3" />
-          <rect x="126" y="70" width="62" height="50" fill="#36424F" />
+          <rect x="12" y="72" width="104" height="14" fill="#0E0E10" />
+          <rect x="12" y="94" width="84" height="7" fill="#B6B6BE" />
+          <rect x="12" y="107" width="92" height="7" fill="#B6B6BE" />
+          <rect x="126" y="70" width="62" height="50" fill="#3A3A42" />
           {[12, 74, 136].map((x) => (
-            <rect key={x} x={x} y="134" width="52" height="52" fill="#FFFFFF" stroke="#C3CBD4" strokeWidth="2" />
+            <rect key={x} x={x} y="134" width="52" height="52" fill="#FFFFFF" stroke="#C8C8CE" strokeWidth="2" />
           ))}
         </Plate>
 

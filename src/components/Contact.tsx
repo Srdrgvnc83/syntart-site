@@ -7,7 +7,7 @@ export function Contact({ t, lang, onRequest }: { t: Dictionary; lang: Lang; onR
   const c = t.contact;
   const link = "underline decoration-copper decoration-2 underline-offset-4 hover:decoration-paper";
   return (
-    <section id="iletisim" className="bg-ink text-paper">
+    <section id="iletisim" className="border-t border-line bg-ink text-paper">
       <div className="wrap grid gap-12 py-16 sm:py-24 lg:grid-cols-2">
         <div>
           <h2 className="section-title">{c.title}</h2>
@@ -16,7 +16,7 @@ export function Contact({ t, lang, onRequest }: { t: Dictionary; lang: Lang; onR
             {c.cta}
           </button>
         </div>
-        <dl className="divide-y divide-ink-line self-center border-y border-ink-line">
+        <dl className="divide-y divide-line self-center border-y border-line">
           {[
             { label: c.whatsapp, value: site.phoneDisplay, href: whatsappUrl() },
             { label: c.phone, value: site.phoneDisplay, href: telUrl },
@@ -47,7 +47,29 @@ export function Footer({ t, lang }: { t: Dictionary; lang: Lang }) {
   // İngilizce metin aynı sayfanın alt bölümünde.
   const anchor = lang === "en" ? "#en" : "";
   return (
-    <footer className="border-t border-ink-line bg-ink text-[0.9375rem] text-mist">
+    <footer className="border-t border-line bg-ink text-[0.9375rem] text-mist">
+      <nav aria-label={t.footer.socialNav} className="border-b border-line">
+        <ul className="wrap flex flex-wrap gap-x-8 py-4 font-semibold text-paper">
+          {[
+            ["Instagram", site.links.instagram],
+            ["LinkedIn", site.links.linkedin],
+            [t.contact.whatsapp, whatsappUrl()],
+            [t.footer.lab, site.links.lab],
+          ].map(([label, href]) => (
+            <li key={href}>
+              <a
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 items-center underline-offset-4 hover:underline"
+              >
+                {label}
+                <span className="sr-only"> ({t.a11y.newTab})</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
       <div className="wrap flex flex-col gap-6 py-8 lg:flex-row lg:items-center lg:justify-between">
         <div>
           <p className="font-semibold text-paper">
@@ -58,9 +80,6 @@ export function Footer({ t, lang }: { t: Dictionary; lang: Lang }) {
         <div className="flex flex-wrap gap-x-6">
           <a href={mailUrl()} className={link}>
             {t.contact.email}
-          </a>
-          <a href={whatsappUrl()} className={link}>
-            {t.contact.whatsapp}
           </a>
           <nav aria-label={t.footer.legalNav} className="flex flex-wrap gap-x-6">
             <a href={`/kvkk${anchor}`} className={link}>

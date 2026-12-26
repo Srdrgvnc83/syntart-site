@@ -32,25 +32,26 @@
 @theme {
   --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
-  --color-ink: #11161c;
-  --color-ink-raised: #1b222b;
-  --color-ink-line: #323c48;
-  --color-paper: #f6f7f8;
-  --color-line: #e3e7ec;
-  --color-field: #7d8894;
-  --color-slate: #4a5561;
-  --color-mist: #aeb8c3;
+  --color-ink: #0e0e10;
+  --color-ink-alt: #121214;
+  --color-card: #18181c;
+  --color-line: rgb(255 255 255 / 0.08);
+  --color-paper: #f5f5f6;
+  --color-mist: #b6b6be;
+  --color-field: #7d7d87;
   --color-copper: #c86432;
   --color-copper-light: #d67543;
+  --color-error: #ff9b8f;
 }
 
 @layer base {
   html {
+    color-scheme: dark;
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
   }
   body {
-    @apply bg-paper font-sans text-ink antialiased;
+    @apply bg-ink font-sans text-paper antialiased;
   }
   h1,
   h2,
@@ -79,7 +80,7 @@
   @apply btn bg-copper text-ink hover:bg-copper-light;
 }
 @utility btn-outline {
-  @apply btn border border-ink text-ink hover:bg-ink hover:text-paper;
+  @apply btn border border-field text-paper hover:border-paper hover:bg-paper hover:text-ink;
 }
 @utility tag {
   @apply font-mono text-[0.8125rem] leading-snug font-medium;
@@ -88,5 +89,5 @@
   @apply text-3xl leading-tight font-bold tracking-tight sm:text-4xl;
 }
 @utility field {
-  @apply mt-1.5 block min-h-12 w-full rounded-md border border-field bg-white px-3.5 py-2.5 text-base font-normal text-ink placeholder:text-slate aria-invalid:border-[#b3261e];
+  @apply mt-1.5 block min-h-12 w-full rounded-md border border-field bg-ink px-3.5 py-2.5 text-base font-normal text-paper placeholder:text-mist aria-invalid:border-error;
 }
