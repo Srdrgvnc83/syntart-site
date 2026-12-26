@@ -124,6 +124,12 @@ export const en: Dictionary = {
       text: "A QR menu and stamp-collecting wallet for cafés and local businesses, with no app to download and no monthly server rent. Includes server-side PIN verification, brute-force protection and a card recovery code.",
       button: "Try the Live Demo",
     },
+    cafe: {
+      tags: ["Live Demo", "TR, EN", "Single Page"],
+      title: "Café Website & Bilingual Menu",
+      text: "A one-page website with a categorised menu for cafés. Visitors switch between Turkish and English with one tap, and directions and WhatsApp links are on the same page. This is a sample design and the menu items are placeholders.",
+      button: "View the Demo",
+    },
     garden: {
       tags: ["Live Product", "Cloudflare D1 & R2", "B2B2C"],
       title: "Anı Bahçesi (Memory Garden) — QR-Coded Digital Memorial Platform",

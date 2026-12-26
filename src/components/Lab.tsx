@@ -34,6 +34,29 @@ function MenuArt() {
   );
 }
 
+/* Bilgisayarda kafe sitesi, telefonda kategorili menü */
+function CafeArt() {
+  return (
+    <svg viewBox="0 0 320 116" className="block w-full" aria-hidden="true">
+      <rect width="320" height="116" fill="#11161C" />
+      <path d="M160 0v116" stroke="#E3E7EC" strokeOpacity="0.5" strokeDasharray="4 5" />
+      <g fill="none" stroke="#E3E7EC" strokeWidth="1.5">
+        <path d="M22 16h112M22 12v8M134 12v8M214 16h56M214 12v8M270 12v8" strokeWidth="1" strokeOpacity="0.5" />
+        {/* site girişi: papyon çizgileri */}
+        <rect x="22" y="26" width="112" height="76" />
+        <path d="M22 40h112M32 33h18M112 33h6M124 33h4" />
+        <path d="M84 50l40 32V50L84 82zM84 58l40 16M124 58L84 74M84 66h40" />
+        <path d="M32 64h36M32 72h28" />
+        <path d="M32 55h40M32 88h24" stroke="#C86432" strokeWidth="4" />
+        {/* telefonda menü */}
+        <rect x="214" y="26" width="56" height="76" rx="5" />
+        <path d="M222 36h8M236 36h10M252 36h10M222 52h22M222 65h26M222 78h20M222 91h24M256 52h6M256 65h6M256 78h6M256 91h6" />
+        <path d="M222 42h8" stroke="#C86432" strokeWidth="3" />
+      </g>
+    </svg>
+  );
+}
+
 /* QR kart ve galeri çerçevesi; alttaki şablon çizimiyle aynı çizgi dili */
 function GardenArt() {
   return (
@@ -96,9 +119,10 @@ function NewTab({ t }: { t: Dictionary }) {
 }
 
 export function Lab({ t }: { t: Dictionary }) {
-  const { menu, garden, web } = t.lab;
+  const { menu, cafe, garden, web } = t.lab;
   const projects = [
     { ...menu, Art: MenuArt, href: "https://syntart-qr-menu.pages.dev/menu/", demo: null },
+    { ...cafe, Art: CafeArt, href: "/papyon-demo", demo: null },
     { ...garden, Art: GardenArt, href: "https://ani-bahcesi.pages.dev", demo: null },
     {
       ...web,
@@ -112,7 +136,7 @@ export function Lab({ t }: { t: Dictionary }) {
       <div className="wrap">
         <h2 className="section-title">{t.lab.title}</h2>
         <p className="mt-4 max-w-2xl text-lg text-slate">{t.lab.text}</p>
-        <div className="mt-10 grid gap-5 lg:grid-cols-3">
+        <div className="mt-10 grid gap-5 lg:grid-cols-2">
           {projects.map(({ Art, ...item }) => (
             <article key={item.title} className="flex flex-col overflow-hidden rounded-lg border border-line bg-white">
               <Art />

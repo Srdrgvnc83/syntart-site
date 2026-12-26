@@ -122,6 +122,12 @@ export const tr = {
       text: "Kafeler ve yerel işletmeler için uygulama indirme zorunluluğu ve aylık sunucu kirası olmayan QR menü ve damga biriktirme cüzdanı. Sunucu taraflı PIN doğrulaması, kaba kuvvet koruması ve kart kurtarma kodu özelliklerine sahiptir.",
       button: "Canlı Demoyu Dene",
     },
+    cafe: {
+      tags: ["Canlı Demo", "TR, EN", "Tek Sayfa"],
+      title: "Kafe Web Sitesi & İki Dilli Menü",
+      text: "Kafeler için tek sayfalık tanıtım sitesi ve kategorili menü. Türkçe ve İngilizce arasında tek dokunuşla geçilir; yol tarifi ve WhatsApp bağlantıları aynı sayfadadır. Örnek tasarımdır, menüdeki ürünler temsilidir.",
+      button: "Demoyu İncele",
+    },
     garden: {
       tags: ["Canlı Ürün", "Cloudflare D1 & R2", "B2B2C"],
       title: "Anı Bahçesi — QR Kodlu Dijital Anma Platformu",
