@@ -54,7 +54,6 @@ export function Footer({ t, lang }: { t: Dictionary; lang: Lang }) {
             ["Instagram", site.links.instagram],
             ["LinkedIn", site.links.linkedin],
             [t.contact.whatsapp, whatsappUrl()],
-            [t.footer.lab, site.links.lab],
           ].map(([label, href]) => (
             <li key={href}>
               <a

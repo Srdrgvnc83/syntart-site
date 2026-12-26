@@ -172,8 +172,7 @@ export const tr = {
     greeting: "Merhaba, SyntArt Studio'dan ön gözlem / teklif istiyorum.",
   },
   footer: {
-    socialNav: "Sosyal medya ve demo bağlantıları",
-    lab: "Demo & Ar-Ge Laboratuvarı",
+    socialNav: "Sosyal medya bağlantıları",
     legalNav: "Yasal sayfalar",
     kvkk: "KVKK Aydınlatma Metni",
     privacy: "Gizlilik Politikası",

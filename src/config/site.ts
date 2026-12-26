@@ -26,6 +26,5 @@ export const site = {
   links: {
     instagram: "https://www.instagram.com/syntartstudio",
     linkedin: "https://www.linkedin.com/in/serdar-g%C3%BCven%C3%A7-3552a4458",
-    lab: "https://syntartstudio.xyz",
   },
 };

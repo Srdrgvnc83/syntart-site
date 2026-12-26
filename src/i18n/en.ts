@@ -174,8 +174,7 @@ export const en: Dictionary = {
     greeting: "Hello, I would like an initial review / quote from SyntArt Studio.",
   },
   footer: {
-    socialNav: "Social media and demo links",
-    lab: "Demo & R&D Lab",
+    socialNav: "Social media links",
     legalNav: "Legal pages",
     kvkk: "Data Protection Notice (KVKK)",
     privacy: "Privacy Policy",
