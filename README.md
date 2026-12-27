@@ -5,7 +5,7 @@ Statik React + Vite + Tailwind sitesi (TR: `/`, EN: `/en/`). Veritabanı ya da s
 - İletişim bilgileri: `src/config/site.ts` (yasal sayfalar da buradan dolar)
 - Metinler: `src/i18n/tr.ts`, `src/i18n/en.ts`
 - KVKK ve gizlilik metinleri: `legal/`
-- Olduğu gibi yayınlanan dosyalar: `public/` (`CNAME` ve Google doğrulama dosyası silinmemeli)
+- Olduğu gibi yayınlanan dosyalar: `public/` (`CNAME`, Google ve Yandex doğrulama dosyaları silinmemeli)
 - WhatsApp önizleme görselleri: `public/og-tr.png`, `public/og-en.png`
 
 ## Komutlar

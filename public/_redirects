@@ -1,4 +1,6 @@
 # Google Search Console dogrulama dosyasi .html adresinde 200 donsun
 /google0244107852d0f458.html /google0244107852d0f458 200
+# Yandex Webmaster dogrulama dosyasi, ayni sebeple
+/yandex_b1616c2cca7d9049.html /yandex_b1616c2cca7d9049 200
 # Papyon demosu kendi adresine tasindi
 /papyon-demo https://papyon-bostanli.pages.dev/ 302
