@@ -6,7 +6,7 @@ const esc = (s: string) =>
 
 /** Her dil sayfasının <head> etiketleri. WhatsApp önizleme kartı buradaki og: etiketlerinden okunur. */
 export function renderHead(lang: Lang): string {
-  const { meta, schemaServices } = dictionaries[lang];
+  const { meta, scope } = dictionaries[lang];
   const abs = (path: string) => site.url + path;
   const other: Lang = lang === "tr" ? "en" : "tr";
 
@@ -21,7 +21,7 @@ export function renderHead(lang: Lang): string {
     founder: { "@type": "Person", name: site.owner },
     address: { "@type": "PostalAddress", addressLocality: "İzmir", addressCountry: "TR" },
     areaServed: [{ "@type": "Country", name: "Türkiye" }, "Worldwide"],
-    makesOffer: Object.values(schemaServices).map((s) => ({
+    makesOffer: scope.items.map((s) => ({
       "@type": "Offer",
       itemOffered: { "@type": "Service", name: s.title, description: s.text },
     })),

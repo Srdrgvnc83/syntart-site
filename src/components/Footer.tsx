@@ -1,4 +1,4 @@
-import { site } from "../config/site";
+import { site, whatsappUrl } from "../config/site";
 import { langPath, type Dictionary, type Lang } from "../i18n";
 
 export function Footer({ t, lang }: { t: Dictionary; lang: Lang }) {
@@ -7,7 +7,7 @@ export function Footer({ t, lang }: { t: Dictionary; lang: Lang }) {
   const links = [
     { label: new URL(site.url).host, href: langPath[lang] },
     { label: t.contact, href: `mailto:${site.email}` },
-    { label: "WhatsApp", href: `https://wa.me/${site.phone}`, newTab: true },
+    { label: "WhatsApp", href: whatsappUrl, newTab: true },
     { label: "KVKK", href: `/kvkk${anchor}` },
     { label: t.privacy, href: `/gizlilik${anchor}` },
   ];

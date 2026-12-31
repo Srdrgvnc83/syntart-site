@@ -1,6 +1,8 @@
 import { DemoCard } from "./components/DemoCard";
 import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
+import { Process } from "./components/Process";
+import { Scope } from "./components/Scope";
 import { useDemos, type Demo } from "./demos";
 import { dictionaries, type Lang } from "./i18n";
 
@@ -11,19 +13,21 @@ export function App({ lang, initialDemos }: { lang: Lang; initialDemos: Demo[] }
   return (
     <div className="flex min-h-dvh flex-col">
       <a
-        href="#urunler"
+        href="#icerik"
         className="btn-copper sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50"
       >
         {t.a11y.skip}
       </a>
       <Header t={t} lang={lang} liveUrl={demos.find((d) => d.url)?.url} />
-      <main id="urunler" className="wrap grow py-8 sm:py-12">
+      <main id="icerik" className="wrap grow py-8 sm:py-12">
         <h1 className="sr-only">SyntArt Studio — {t.products}</h1>
         <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {demos.map((demo) => (
             <DemoCard key={demo.title} demo={demo} t={t} />
           ))}
         </ul>
+        <Scope t={t} />
+        <Process t={t} />
       </main>
       <Footer t={t} lang={lang} />
     </div>

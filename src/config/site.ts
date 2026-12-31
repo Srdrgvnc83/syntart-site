@@ -8,3 +8,5 @@ export const site = {
   phone: "905013650643",
   locationLabel: { tr: "Bostanlı, İzmir", en: "Bostanlı, Izmir" },
 };
+
+export const whatsappUrl = `https://wa.me/${site.phone}`;

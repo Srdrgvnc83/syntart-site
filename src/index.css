@@ -69,6 +69,12 @@
 @utility wrap {
   @apply mx-auto w-full max-w-7xl px-4 sm:px-8;
 }
+@utility block-title {
+  @apply border-b border-line pb-3 font-mono text-lg font-bold;
+}
+@utility btn-outline {
+  @apply inline-flex min-h-12 items-center border border-copper px-6 font-mono font-bold whitespace-nowrap text-copper hover:bg-copper hover:text-ground;
+}
 /* Bakır zeminde bilerek koyu yazı: beyazın kontrastı yetersiz. */
 @utility btn-copper {
   @apply inline-flex min-h-11 items-center border border-copper bg-copper px-3 font-mono font-bold whitespace-nowrap text-ground hover:bg-ground hover:text-copper sm:px-5;

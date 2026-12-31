@@ -26,19 +26,38 @@ export const en: Dictionary = {
   inPreparation: "In preparation",
   contact: "Contact",
   privacy: "Privacy",
-  /** Yalnızca arama motorlarına verilen yapısal veri (JSON-LD) için; sayfada görünmez. */
-  schemaServices: {
-    web: {
-      title: "Multilingual Corporate Web & Export Showcase",
-      text: "A corporate site where buyers at home and abroad can study your product in their own language.",
-    },
-    video: {
-      title: "Corporate Promo Video & Trade Fair QR Kits",
-      text: "Promotional material for fairs, catalogues and your website, made from the footage you already have.",
-    },
-    tools: {
-      title: "Light Web Tools & QR Systems",
-      text: "Small, focused tools that run in the phone's browser, with no app to install.",
-    },
+  scope: {
+    title: "SCOPE",
+    items: [
+      {
+        title: "QR Showcase & Menu",
+        text: "Digital menu with a mobile admin panel, no subscription and no commission",
+        tag: "Fixed Setup",
+      },
+      {
+        title: "Multilingual B2B Web",
+        text: "Export-focused corporate showcase (TR / EN / DE / RU / AR)",
+        tag: "Fixed Scope",
+      },
+      {
+        title: "Trade Fair QR Kit",
+        text: "Fast on-stand catalogue and a direct WhatsApp contact flow",
+        tag: "Fast Delivery",
+      },
+      {
+        title: "Ads Setup",
+        text: "Google Ads & Meta Ads groundwork for local businesses",
+        tag: "Measurable",
+      },
+    ],
   },
+  process: {
+    title: "PROCESS",
+    steps: [
+      { title: "Scope", text: "Requirements are settled, then you get a fixed price and a delivery date." },
+      { title: "Setup", text: "A live demo is prepared on isolated Cloudflare infrastructure." },
+      { title: "Delivery", text: "The domain and admin panel password are handed over; no monthly rent." },
+    ],
+  },
+  whatsappCta: "Message on WhatsApp",
 };
