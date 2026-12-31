@@ -23,6 +23,7 @@ export const tr = {
   noImage: "[ görsel yok ]",
   inPreparation: "Hazırlanıyor",
   contact: "İletişim",
+  privacy: "Gizlilik",
   /** Yalnızca arama motorlarına verilen yapısal veri (JSON-LD) için; sayfada görünmez. */
   schemaServices: {
     web: {

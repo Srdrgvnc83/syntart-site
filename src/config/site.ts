@@ -4,7 +4,7 @@ export const site = {
   owner: "Serdar Güvenç",
   url: "https://syntartstudio.com",
   email: "info@syntartstudio.com",
-  /** Yalnızca rakam, başında ülke kodu. Sayfada görünmez, arama motoru bilgisinde kullanılır. */
+  /** WhatsApp numarası: yalnızca rakam, başında ülke kodu. */
   phone: "905013650643",
   locationLabel: { tr: "Bostanlı, İzmir", en: "Bostanlı, Izmir" },
 };

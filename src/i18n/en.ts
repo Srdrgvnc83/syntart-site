@@ -25,6 +25,7 @@ export const en: Dictionary = {
   noImage: "[ no image ]",
   inPreparation: "In preparation",
   contact: "Contact",
+  privacy: "Privacy",
   /** Yalnızca arama motorlarına verilen yapısal veri (JSON-LD) için; sayfada görünmez. */
   schemaServices: {
     web: {
