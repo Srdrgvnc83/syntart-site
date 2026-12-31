@@ -5,12 +5,14 @@ import { langFromPath } from "./i18n";
 import "./index.css";
 
 const root = document.getElementById("root")!;
+// Yayında sayfa hazır HTML ile gelir; geliştirme sunucusunda boş başlar, kartlar demos.json'dan dolar.
+const prerendered = root.firstElementChild !== null;
+const initialDemos = prerendered ? JSON.parse(document.getElementById("demos")!.textContent!) : [];
 const app = (
   <StrictMode>
-    <App lang={langFromPath(location.pathname)} />
+    <App lang={langFromPath(location.pathname)} initialDemos={initialDemos} />
   </StrictMode>
 );
 
-// Yayında sayfa hazır HTML ile gelir; geliştirme sunucusunda boş başlar.
-if (root.firstElementChild) hydrateRoot(root, app);
+if (prerendered) hydrateRoot(root, app);
 else createRoot(root).render(app);

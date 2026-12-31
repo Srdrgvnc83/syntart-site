@@ -1,93 +1,75 @@
 @import "tailwindcss";
 
 @font-face {
-  font-family: "Plus Jakarta Sans";
-  font-weight: 200 800;
+  font-family: "Inter";
+  font-weight: 100 900;
   font-display: swap;
-  src: url("/fonts/jakarta-latin-ext.woff2") format("woff2");
+  src: url("/fonts/inter-latin-ext.woff2") format("woff2");
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0;
 }
 @font-face {
-  font-family: "Plus Jakarta Sans";
-  font-weight: 200 800;
+  font-family: "Inter";
+  font-weight: 100 900;
   font-display: swap;
-  src: url("/fonts/jakarta-latin.woff2") format("woff2");
+  src: url("/fonts/inter-latin.woff2") format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122;
 }
 @font-face {
-  font-family: "IBM Plex Mono";
+  font-family: "JetBrains Mono";
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/plex-mono-latin-ext.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+1E00-1E9F;
+  src: url("/fonts/jetbrains-mono-medium.woff2") format("woff2");
 }
 @font-face {
-  font-family: "IBM Plex Mono";
-  font-weight: 500;
+  font-family: "JetBrains Mono";
+  font-weight: 700;
   font-display: swap;
-  src: url("/fonts/plex-mono-latin.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F;
+  src: url("/fonts/jetbrains-mono-bold.woff2") format("woff2");
 }
 
+/*
+ * Görsel kimlik kilidi: Tailwind'in hazır renk, köşe, gölge ve bulanıklık değerleri kapalı.
+ * Sınıf olarak yalnızca aşağıdaki renkler kullanılabilir. Gradyan da eklenmez.
+ */
 @theme {
-  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
-  --color-ink: #0e0e10;
-  --color-ink-alt: #121214;
-  --color-card: #18181c;
-  --color-line: rgb(255 255 255 / 0.08);
-  --color-paper: #f5f5f6;
-  --color-mist: #b6b6be;
-  --color-field: #7d7d87;
-  --color-copper: #c86432;
-  --color-copper-light: #d67543;
-  --color-error: #ff9b8f;
+  --color-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --inset-shadow-*: initial;
+  --drop-shadow-*: initial;
+  --blur-*: initial;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-ground: #181818;
+  --color-surface: #1f1f1f;
+  --color-line: #2e2e2e;
+  --color-copper: #d47a42;
+  --color-text: #ededed;
+  --color-muted: #a8a8a8;
 }
 
 @layer base {
   html {
     color-scheme: dark;
-    scroll-behavior: smooth;
     scroll-padding-top: 5rem;
   }
   body {
-    @apply bg-ink font-sans text-paper antialiased;
+    @apply bg-ground font-sans text-text antialiased;
   }
-  h1,
-  h2,
-  h3 {
-    text-wrap: balance;
+  .font-mono {
+    font-weight: 500;
   }
   :focus-visible {
-    outline: 3px solid var(--color-copper);
+    outline: 2px solid var(--color-copper);
     outline-offset: 3px;
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html {
-      scroll-behavior: auto;
-    }
   }
 }
 
 @utility wrap {
-  @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-8;
 }
-/* Bakır zeminde koyu yazı: beyaz yazı okunabilirlik eşiğinin altında kalıyor. */
-@utility btn {
-  @apply inline-flex min-h-12 cursor-pointer items-center justify-center rounded-md px-6 py-3 text-center text-base font-bold transition-colors;
-}
+/* Bakır zeminde bilerek koyu yazı: beyazın kontrastı yetersiz. */
 @utility btn-copper {
-  @apply btn bg-copper text-ink hover:bg-copper-light;
-}
-@utility btn-outline {
-  @apply btn border border-field text-paper hover:border-paper hover:bg-paper hover:text-ink;
-}
-@utility tag {
-  @apply font-mono text-[0.8125rem] leading-snug font-medium;
-}
-@utility section-title {
-  @apply text-3xl leading-tight font-bold tracking-tight sm:text-4xl;
-}
-@utility field {
-  @apply mt-1.5 block min-h-12 w-full rounded-md border border-field bg-ink px-3.5 py-2.5 text-base font-normal text-paper placeholder:text-mist aria-invalid:border-error;
+  @apply inline-flex min-h-11 items-center border border-copper bg-copper px-3 font-mono font-bold whitespace-nowrap text-ground hover:bg-ground hover:text-copper sm:px-5;
 }

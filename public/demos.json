@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Papyon Cafe",
+    "image": "/demos/papyon-cafe.webp",
+    "stack": ["Cloudflare Pages", "D1", "PWA"],
+    "url": "https://papyon.syntartstudio.xyz"
+  },
+  {
+    "title": "Demo 02",
+    "image": "",
+    "stack": ["Cloudflare Pages"],
+    "url": ""
+  },
+  {
+    "title": "Demo 03",
+    "image": "",
+    "stack": ["Cloudflare Pages"],
+    "url": ""
+  }
+]

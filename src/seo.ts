@@ -26,7 +26,7 @@ export function renderHead(lang: Lang): string {
       itemOffered: { "@type": "Service", name: s.title, description: s.text },
     })),
     email: site.email,
-    telephone: `+${site.whatsappNumber}`,
+    telephone: `+${site.phone}`,
     sameAs: ["https://www.instagram.com/syntartstudio"],
   };
 

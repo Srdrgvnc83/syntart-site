@@ -2,6 +2,9 @@
 
 Statik React + Vite + Tailwind sitesi (TR: `/`, EN: `/en/`). Veritabanı ya da sunucu kodu yok.
 
+- Demo kartları: `public/demos.json` (`title`, `image`, `stack`, `url`). `image` boşsa yer tutucu, `url` boşsa "Hazırlanıyor" görünür. Ekran görüntüleri `public/demos/`, 1280×720 WebP. Rozetler tek satırdır, sığmayan gizlenir (en çok 3-4 kısa rozet).
+- "Canlı Demo" düğmesi, listede `url` alanı dolu ilk kaydı açar
+- Renk ve yazı tipi kuralları: `src/index.css` (köşe yuvarlama, gölge, gradyan ve bulanıklık yok)
 - İletişim bilgileri: `src/config/site.ts` (yasal sayfalar da buradan dolar)
 - Metinler: `src/i18n/tr.ts`, `src/i18n/en.ts`
 - KVKK ve gizlilik metinleri: `legal/`
@@ -27,5 +30,6 @@ npx wrangler pages deploy dist --project-name syntart-studio --branch main
 ## Şu anki yayın düzeni
 
 - syntartstudio.com, Cloudflare Pages'teki `syntart-studio` projesinden yayınlanır. Proje git'e bağlı değildir: `git push` canlı siteyi değiştirmez, `dist/` ayrıca yüklenir.
-- Güncel kaynak kod: `claude/project-thread-3w3fap` dalı (27 Aralık 2026'da canlıya alındı; `claude/project-thread-171vsn` dalının devamı).
+- Bu dal (`claude/project-thread-n6vfsq`): yeni endüstriyel vitrin tasarımı, 31 Aralık 2026 itibarıyla henüz canlıya alınmadı.
+- Canlıdaki sürümün kaynağı: `claude/project-thread-3w3fap` dalı (27 Aralık 2026'da canlıya alındı; `claude/project-thread-171vsn` dalının devamı).
 - `main`: eski GitHub Pages'in derlenmiş dosyaları. GitHub Pages kapatılmadan kaynak kodla birleştirilmemeli.
