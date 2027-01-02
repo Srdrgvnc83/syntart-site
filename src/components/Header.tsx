@@ -13,7 +13,7 @@ export function Header({ t, lang, liveUrl }: { t: Dictionary; lang: Lang; liveUr
           {site.name}
         </a>
         <nav aria-label={t.a11y.mainNav}>
-          <a href="#kapsam" className="flex min-h-11 items-center px-1 text-muted hover:text-text sm:px-3">
+          <a href={`${langPath[lang]}#kapsam`} className="flex min-h-11 items-center px-1 text-muted hover:text-text sm:px-3">
             {t.products}
           </a>
         </nav>

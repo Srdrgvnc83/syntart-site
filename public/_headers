@@ -16,6 +16,12 @@
 /en/
   Cache-Control: public, max-age=0, must-revalidate, no-transform
 
+/urun/*
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
+/en/urun/*
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
 /kvkk
   Cache-Control: public, max-age=0, must-revalidate, no-transform
 

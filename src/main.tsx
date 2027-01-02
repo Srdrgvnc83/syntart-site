@@ -1,7 +1,7 @@
 import { StrictMode } from "react";
 import { createRoot, hydrateRoot } from "react-dom/client";
 import { App } from "./App";
-import { langFromPath } from "./i18n";
+import { routeFromPath } from "./i18n";
 import "./index.css";
 
 const root = document.getElementById("root")!;
@@ -10,7 +10,7 @@ const prerendered = root.firstElementChild !== null;
 const initialDemos = prerendered ? JSON.parse(document.getElementById("demos")!.textContent!) : [];
 const app = (
   <StrictMode>
-    <App lang={langFromPath(location.pathname)} initialDemos={initialDemos} />
+    <App route={routeFromPath(location.pathname)} initialDemos={initialDemos} />
   </StrictMode>
 );
 

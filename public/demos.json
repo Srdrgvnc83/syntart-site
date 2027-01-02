@@ -3,7 +3,68 @@
     "title": "Papyon Cafe",
     "image": "/demos/papyon-cafe.webp",
     "stack": ["Cloudflare Pages", "D1", "PWA"],
-    "url": "https://papyon.syntartstudio.xyz"
+    "url": "https://papyon.syntartstudio.xyz",
+    "slug": "papyon-qr",
+    "summary": "Müşteri QR kodu okutur ve güncel menüyü uygulama indirmeden telefonunda açar. İşletme ürünleri ve fiyatları şifreli mobil panelden kendisi günceller; kaydedilen fiyat menüye hemen yansır.",
+    "gallery": [
+      {
+        "url": "/demos/papyon-qr/musteri-menusu.webp",
+        "caption": "Müşteri menüsü",
+        "portrait": true
+      },
+      {
+        "url": "/demos/papyon-qr/yonetim-paneli.webp",
+        "caption": "Mobil yönetim paneli",
+        "portrait": true
+      },
+      {
+        "url": "/demos/papyon-qr/kategori-gorunumu.webp",
+        "caption": "Kategori görünümü"
+      }
+    ],
+    "features": [
+      "4 eylemli mobil yönetim paneli: fiyat güncelleme, ürün ekleme, silme ve arama",
+      "Aylık abonelik ve komisyon yok",
+      "TR/EN dil desteği",
+      "Kalıcı domain & QR yapısı",
+      "Veritabanına ulaşılamazsa yedek menü görünür"
+    ],
+    "specs": [
+      "Altyapı: Cloudflare Pages + D1",
+      "Teslim: Sabit Kurulum",
+      "Dil: TR / EN"
+    ],
+    "en": {
+      "summary": "Customers scan the QR code and open the current menu on their phone with no app to install. The business updates products and prices from a password-protected mobile panel; a saved price shows on the menu right away.",
+      "gallery": [
+        {
+          "url": "/demos/papyon-qr/musteri-menusu.webp",
+          "caption": "Customer menu",
+          "portrait": true
+        },
+        {
+          "url": "/demos/papyon-qr/yonetim-paneli.webp",
+          "caption": "Mobile admin panel",
+          "portrait": true
+        },
+        {
+          "url": "/demos/papyon-qr/kategori-gorunumu.webp",
+          "caption": "Category view"
+        }
+      ],
+      "features": [
+        "Mobile admin panel with 4 actions: update a price, add, delete and search products",
+        "No monthly subscription and no commission",
+        "TR/EN language support",
+        "Permanent domain & QR structure",
+        "A backup menu is shown if the database cannot be reached"
+      ],
+      "specs": [
+        "Infrastructure: Cloudflare Pages + D1",
+        "Delivery: Fixed Setup",
+        "Languages: TR / EN"
+      ]
+    }
   },
   {
     "title": "Demo 02",

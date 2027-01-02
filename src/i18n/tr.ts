@@ -20,6 +20,13 @@ export const tr = {
   products: "Ürünler",
   liveDemo: "Canlı Demo",
   viewLive: "Canlı Gör",
+  viewDetail: "Detay",
+  detail: {
+    back: "Vitrine Dön",
+    gallery: "Ekran görüntüleri",
+    features: "ÖZELLİKLER",
+    openDemo: "Canlı Demoyu Aç",
+  },
   noImage: "[ görsel yok ]",
   inPreparation: "Hazırlanıyor",
   contact: "İletişim",

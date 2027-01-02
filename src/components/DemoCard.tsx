@@ -1,39 +1,12 @@
-import { useCallback, useState } from "react";
-import type { Demo } from "../demos";
-import type { Dictionary } from "../i18n";
+import { hasDetail, type Demo } from "../demos";
+import { productPath, type Dictionary, type Lang } from "../i18n";
+import { Screenshot } from "./Screenshot";
 
-function Screenshot({ src, alt, placeholder }: { src: string; alt: string; placeholder: string }) {
-  const [failed, setFailed] = useState(false);
-  // Sayfa hazır HTML ile geldiği için görsel, React devreye girmeden önce hata vermiş olabilir.
-  const checkEarlyError = useCallback((img: HTMLImageElement | null) => {
-    if (img?.complete && img.currentSrc && img.naturalWidth === 0) setFailed(true);
-  }, []);
-
-  if (!src || failed) {
-    return (
-      <div className="flex aspect-video items-center justify-center bg-surface p-4 text-center font-mono text-[0.8125rem] text-muted">
-        {placeholder}
-      </div>
-    );
-  }
+export function DemoCard({ demo, t, lang }: { demo: Demo; t: Dictionary; lang: Lang }) {
   return (
-    <img
-      ref={checkEarlyError}
-      src={src}
-      alt={alt}
-      width={1280}
-      height={720}
-      loading="lazy"
-      decoding="async"
-      onError={() => setFailed(true)}
-      className="aspect-video w-full bg-surface object-cover object-top"
-    />
-  );
-}
-
-export function DemoCard({ demo, t }: { demo: Demo; t: Dictionary }) {
-  return (
-    <li className="flex min-w-0 flex-col border border-line bg-surface">
+    <li
+      className={`relative flex min-w-0 flex-col border border-line bg-surface ${hasDetail(demo) ? "hover:border-copper" : ""}`}
+    >
       <div className="border-b border-line">
         <Screenshot
           key={demo.image}
@@ -55,13 +28,22 @@ export function DemoCard({ demo, t }: { demo: Demo; t: Dictionary }) {
             </li>
           ))}
         </ul>
-        <div className="mt-4 font-mono text-sm">
+        <div className="mt-4 flex flex-wrap gap-x-6 font-mono text-sm">
+          {/* Bağlantının tıklama alanı bütün kartı kaplar; "Canlı Gör" onun üstünde kalır. */}
+          {hasDetail(demo) && (
+            <a
+              href={productPath(lang, demo.slug)}
+              className="inline-flex min-h-11 items-center font-bold text-copper underline-offset-4 after:absolute after:inset-0 hover:underline"
+            >
+              {t.viewDetail} →<span className="sr-only"> {demo.title}</span>
+            </a>
+          )}
           {demo.url ? (
             <a
               href={demo.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-11 items-center font-bold text-copper underline-offset-4 hover:underline"
+              className="relative z-10 inline-flex min-h-11 items-center font-bold text-copper underline-offset-4 hover:underline"
             >
               {t.viewLive} →
               <span className="sr-only">

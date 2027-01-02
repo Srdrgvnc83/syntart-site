@@ -3,6 +3,7 @@
 Statik React + Vite + Tailwind sitesi (TR: `/`, EN: `/en/`). Veritabanı ya da sunucu kodu yok.
 
 - Demo kartları: `public/demos.json` (`title`, `image`, `stack`, `url`). `image` boşsa yer tutucu, `url` boşsa "Hazırlanıyor" görünür. Ekran görüntüleri `public/demos/`, 1280×720 WebP. Rozetler tek satırdır, sığmayan gizlenir (en çok 3-4 kısa rozet).
+- Ürün detay sayfası: kayıtta `slug` ve `url` doluysa `/urun/<slug>` (EN: `/en/urun/<slug>`) derlemede oluşur; yeni `slug` için yeniden derleme gerekir. İçeriği isteğe bağlı `summary`, `gallery` (`url`, `caption`, dikey telefon görüntüsünde `portrait: true`), `features`, `specs`; İngilizcesi `en` altında.
 - "Canlı Demo" düğmesi, listede `url` alanı dolu ilk kaydı açar
 - Renk ve yazı tipi kuralları: `src/index.css` (köşe yuvarlama, gölge, gradyan ve bulanıklık yok)
 - İletişim bilgileri: `src/config/site.ts` (yasal sayfalar da buradan dolar)

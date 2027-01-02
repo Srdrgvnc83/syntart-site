@@ -11,16 +11,26 @@ const demos = JSON.parse(await readFile(new URL("demos.json", dist), "utf8"));
 const demosScript = JSON.stringify(demos).replace(/</g, "\\u003c");
 const pages = renderPages(demos);
 for (const { lang, path, head, html } of pages) {
-  const dir = new URL(`.${path}`, dist);
-  await mkdir(dir, { recursive: true });
+  // "/en/" -> en/index.html, "/urun/x" -> urun/x.html (Cloudflare uzantısız adreste açar)
+  const file = new URL(`.${path}${path.endsWith("/") ? "index" : ""}.html`, dist);
+  await mkdir(new URL(".", file), { recursive: true });
   const page = template
     .replace('<html lang="tr">', () => `<html lang="${lang}">`)
     .replace("<!--app-head-->", () => head)
     .replace("<!--app-html-->", () => html)
     .replace("<!--app-demos-->", () => demosScript);
   if (page.includes("<!--app-")) throw new Error(`${path}: şablon alanı doldurulamadı`);
-  await writeFile(new URL("index.html", dir), page);
+  await writeFile(file, page);
 }
+
+// Ürün sayfaları site haritasına kendiliğinden eklenir.
+const sitemap = new URL("sitemap.xml", dist);
+const today = new Date().toISOString().slice(0, 10);
+const productUrls = pages
+  .filter((p) => p.path.includes("/urun/"))
+  .map((p) => `  <url><loc>https://syntartstudio.com${p.path}</loc><lastmod>${today}</lastmod></url>\n`)
+  .join("");
+await writeFile(sitemap, (await readFile(sitemap, "utf8")).replace("</urlset>", () => `${productUrls}</urlset>`));
 
 for (const file of await readdir(legal)) {
   const source = await readFile(new URL(file, legal), "utf8");

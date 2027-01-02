@@ -22,6 +22,13 @@ export const en: Dictionary = {
   products: "Products",
   liveDemo: "Live Demo",
   viewLive: "View Live",
+  viewDetail: "Details",
+  detail: {
+    back: "Back to Showcase",
+    gallery: "Screenshots",
+    features: "FEATURES",
+    openDemo: "Open the Live Demo",
+  },
   noImage: "[ no image ]",
   inPreparation: "In preparation",
   contact: "Contact",
